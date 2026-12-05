@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome Agentic DevOps — AI Agents, MCP Servers &amp; SRE Agents</title>
 <meta name="description" content="Curated, link-verified map of agentic DevOps: open-source SRE agents, MCP servers, coding agents, agentic CI/CD, frameworks, protocols, and research.">
-<meta name="theme-color" content="#0d9488">
+<meta name="theme-color" content="#12221e">
 <link rel="canonical" href="https://agenticdevops.online/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="website">
@@ -69,54 +69,127 @@
   ]
 }
 </script>
-<style>
-:root {
-  --bg: #ffffff; --fg: #1e293b; --muted: #64748b; --accent: #0d9488;
-  --border: #e2e8f0; --code-bg: #f1f5f9; --link: #0d9488;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --accent: #2dd4bf;
-    --border: #1e293b; --code-bg: #1e293b; --link: #2dd4bf; }
-}
-* { box-sizing: border-box; }
-body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); }
-.topbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--bg); border-bottom: 1px solid var(--border); }
-.topbar .brand { font-weight: 700; color: var(--accent); text-decoration: none; font-size: 15px; }
-.topbar .gh { color: var(--muted); text-decoration: none; font-size: 14px; }
-main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
-h1 { font-size: 2rem; line-height: 1.25; margin: 8px 0 12px; }
-h2 { font-size: 1.4rem; margin-top: 2.2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
-h3 { font-size: 1.1rem; margin-top: 1.6em; }
-a { color: var(--link); }
-h2 a, h3 a { color: inherit; text-decoration: none; }
-img { max-width: 100%; height: auto; }
-table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
-th, td { border: 1px solid var(--border); padding: 6px 12px; text-align: left; font-size: 14px; }
-th { background: var(--code-bg); }
-code { background: var(--code-bg); border-radius: 4px; padding: 1px 5px; font-size: 0.9em; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--accent); background: var(--code-bg); border-radius: 0 6px 6px 0; color: var(--fg); }
-hr { border: none; border-top: 1px solid var(--border); margin: 2.5em 0; }
-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; text-align: center; padding: 24px 20px 40px; }
-</style>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="preload" href="assets/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/demo-showcase.css">
+<script src="assets/directory.js" defer></script>
 </head>
-<body>
-<nav class="topbar">
-  <a class="brand" href="/">❯ agenticdevops.online</a>
-  <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
-</nav>
-<main>
-<p align="center"><img src="assets/banner.svg" alt="Awesome Agentic DevOps banner — curated star over a conveyor of resource categories" width="100%"></p>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="topbar page-width" aria-label="Main">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Agentic DevOps</span></a>
+    <div class="topbar-links">
+      <a href="#resources">Resources</a>
+      <a href="#demos">Demos</a>
+      <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>
+<main class="page-width" id="main" tabindex="-1">
+<section class="site-hero" aria-labelledby="awesome-agentic-devops">
+  <div class="hero-copy">
+    <h1 id="awesome-agentic-devops">Awesome <span>Agentic DevOps</span></h1>
+    <p>Explore the open-source agents, MCP servers, and workflows changing how engineers deploy, diagnose, and repair software.</p>
+    <div class="hero-actions">
+      <a class="hero-button" href="#resources">Browse resources</a>
+      <a class="hero-demo-link" href="#demos">Explore the demos <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="assets/network-rack.webp" width="1200" height="800" alt="" fetchpriority="high">
+  </div>
+</section>
 
-<h1 id="awesome-agentic-devops">Awesome Agentic DevOps</h1>
-<p><a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a></p>
-<blockquote>
-<p><strong>Web:</strong> <a href="https://agenticdevops.online">agenticdevops.online</a> — this list as a website (Vercel; rebuild with <code>scripts/build-site.sh</code> after editing this README).</p>
-</blockquote>
-<p>A curated list of <strong>Agentic DevOps</strong> resources — the shift from deterministic, script-driven DevOps to autonomous AI agents that reason, act on infrastructure, self-correct, and collaborate with humans across the software delivery lifecycle.</p>
-<p>Curated from six seed sources, then extended with independent web, GitHub, and YouTube research. <strong>Every GitHub link was verified against the live API on 2026-10-17</strong> (archived/moved repos were caught and handled — see the ⚠️ notes). Star counts are ⭐ as of that date.</p>
-<p><strong>🌐 Web directory:</strong> <a href="https://awesome-agentic-devops.vercel.app">awesome-agentic-devops.vercel.app</a> — this list as a searchable, filterable single-page site.</p>
-<p><strong>Sources:</strong> <a href="https://agenticdevops.fm">agenticdevops.fm</a> · <a href="https://opsera.ai/blog/what-is-agentic-devops">Opsera: What is Agentic DevOps?</a> · <a href="https://github.com/agenticsorg/devops">agenticsorg/devops</a> · <a href="https://super-agentic.ai/agentic-devops">super-agentic.ai</a> · <a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> · <a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — plus DORA, Microsoft/GitHub, Harness, StackOne, and the open-source SRE-agent ecosystem.</p>
-<h2 id="contents">Contents</h2>
+<section class="demo-showcase" id="demos" aria-labelledby="demos-title" tabindex="-1">
+  <header class="demo-heading">
+    <h2 id="demos-title">Agentic&nbsp;DevOps demos</h2>
+    <p>Explore five projects from <a href="https://adventurewavelabs.space/">AdventureWave Labs</a>, from the first Kubernetes alert to a verified cloud cost fix.</p>
+  </header>
+
+  <article class="demo-feature demo-link-card">
+    <div class="demo-feature-copy">
+      <h3>Agentic DevOps Extravaganza</h3>
+      <p>Follow K8sGPT and kubectl through a recorded remediation run on a simulated cluster. The rescan went from eight findings to zero.</p>
+      <a class="demo-action demo-action-primary" href="https://agentic-devops-extravaganza.vercel.app/" aria-label="Open demo: Agentic DevOps Extravaganza">Open demo</a>
+    </div>
+    <figure class="demo-recording">
+      <figcaption>Recorded Kubernetes run</figcaption>
+      <img src="assets/demos/kubernetes-remediation.webp" width="924" height="624" loading="lazy" decoding="async" alt="Terminal capture from the Kubernetes remediation run">
+    </figure>
+  </article>
+
+  <div class="demo-grid">
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/aops-pipeline.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <h3>A.O.P.S. SRE Pipeline</h3>
+        <p class="demo-category">Incident response</p>
+        <p>Fire a sandbox alert and watch Prometheus, n8n and Popeye turn it into a remediation runbook in Slack.</p>
+        <a class="demo-action" href="https://aops-sre-pipeline.vercel.app/" aria-label="Open demo: A.O.P.S. SRE Pipeline">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/moor-drift.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <h3>Moor</h3>
+        <p class="demo-category">Configuration drift</p>
+        <p>Watch a Docker Compose stack drift from its declared state, then see Moor detect and repair the changes.</p>
+        <a class="demo-action" href="https://moor-devops-demo.vercel.app/" aria-label="Open demo: Moor">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/gitops-rollout.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <h3>GitOps Progressive Delivery</h3>
+        <p class="demo-category">Progressive delivery</p>
+        <p>Follow a canary rollout as it breaches a Prometheus SLO and Argo Rollouts sends traffic back to the stable release.</p>
+        <a class="demo-action" href="https://gitops-progressive-delivery-demo.vercel.app/" aria-label="Open demo: GitOps Progressive Delivery">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/cloudtrim-audit.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <h3>CloudTrim</h3>
+        <p class="demo-category">Cloud cost optimization</p>
+        <p>Trace an AWS audit in an emulator from waste findings and remediation to verified before-and-after costs.</p>
+        <a class="demo-action" href="https://cloud-trim-demo.vercel.app/" aria-label="Open demo: CloudTrim">Open demo</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="resources" class="resource-directory" aria-labelledby="resources-title" tabindex="-1">
+  <header class="directory-heading">
+    <div>
+      <h2 id="resources-title">Resource directory</h2>
+      <p>Find tools, research, and talks by topic or search the whole collection.</p>
+    </div>
+    <div class="directory-search" role="search" hidden>
+      <label for="resource-search">Search resources</label>
+      <div class="search-field">
+        <input id="resource-search" type="search" placeholder="Try Kubernetes or FinOps" autocomplete="off">
+        <button id="clear-search" type="button" hidden>Clear</button>
+      </div>
+      <p id="search-status" role="status"></p>
+    </div>
+  </header>
+  <div class="directory-layout">
+    <nav class="directory-topics" aria-label="Resource topics">
+      <details id="contents" open>
+        <summary>Browse by topic</summary>
+
 <ul>
 <li><a href="#what-is-agentic-devops">What is Agentic DevOps?</a></li>
 <li><a href="#concepts--mental-models">Concepts &amp; Mental Models</a></li>
@@ -139,8 +212,13 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="#related-awesome-lists">Related Awesome Lists</a></li>
 <li><a href="#contributing">Contributing</a></li>
 </ul>
-<hr />
-<h2 id="what-is-agentic-devops">What is Agentic DevOps?</h2>
+      </details>
+    </nav>
+    <div class="directory-results">
+      <p id="empty-results" hidden>No matching resources. Try a broader term or clear the search.</p>
+
+<section class="resource-group" aria-labelledby="what-is-agentic-devops">
+<h2 tabindex="-1" id="what-is-agentic-devops">What is Agentic DevOps?</h2>
 <p>A synthesis of the definitions this list is built on:</p>
 <blockquote>
 <p><strong>Microsoft (Build 2025):</strong> AI-powered agents operating as members of dev and ops teams — Copilot agents plus Azure automating, optimizing, and accelerating the entire software lifecycle. <a href="https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure">Azure blog</a> · <a href="https://azure.microsoft.com/en-us/solutions/devops">Azure solution page</a></p>
@@ -154,7 +232,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <blockquote>
 <p><strong>What it is NOT</strong> (per Opsera): not traditional CI/CD automation (deterministic vs. probabilistic), not just LLM code generation (no agency), and not AIOps (AIOps surfaces anomalies; agentic DevOps reasons through causes and executes remediation).</p>
 </blockquote>
-<h2 id="concepts--mental-models">Concepts &amp; Mental Models</h2>
+</section>
+<section class="resource-group" aria-labelledby="concepts--mental-models">
+<h2 tabindex="-1" id="concepts--mental-models">Concepts &amp; Mental Models</h2>
 <ul>
 <li><a href="https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure">Agentic DevOps — Microsoft Build 2025 announcement</a> — the canonical launch framing of the term.</li>
 <li><a href="https://developer.microsoft.com/blog/reimagining-every-phase-of-the-developer-lifecycle">Agentic DevOps in action: reimagining every phase of the developer lifecycle</a> — Microsoft Developer Blog, May 2025.</li>
@@ -166,7 +246,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/microsoft/Build26-BRK202-azure-devops-meets-github-the-path-to-ai-powered-sdlc">The Agentic DevOps mental model — Microsoft Build 2026 BRK202</a> ⚠️ <em>session repo (archived after the event)</em>: hybrid GitHub + Azure Boards/Pipelines patterns for an AI-powered SDLC.</li>
 <li><a href="https://developers.redhat.com/articles/operationalize-ai-agents-on-openshift-with-kubernetes-primitives">Operationalize AI agents with OpenShift/Kubernetes — Red Hat</a> — running AIOps agents on K8s primitives.</li>
 </ul>
-<h2 id="protocols-mcp-a2a-ag-ui">Protocols: MCP, A2A, AG-UI</h2>
+</section>
+<section class="resource-group" aria-labelledby="protocols-mcp-a2a-ag-ui">
+<h2 tabindex="-1" id="protocols-mcp-a2a-ag-ui">Protocols: MCP, A2A, AG-UI</h2>
 <p>The interoperability layer that made agentic DevOps practical (<a href="https://www.stackone.com/blog/ai-agent-tools-landscape-2026">StackOne landscape framing</a>: "MCP is how agents use tools. A2A is how agents collaborate.")</p>
 <ul>
 <li><a href="https://modelcontextprotocol.io/">Model Context Protocol</a> — the open standard for agent↔︎tool integration (now under the Linux Foundation).</li>
@@ -177,7 +259,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://a2a-protocol.org/">A2A (Agent2Agent protocol)</a> · <a href="https://github.com/a2aproject/A2A">a2aproject/A2A</a> ⭐26.2k — agent-to-agent interoperability, originally from Google, now Linux Foundation.</li>
 <li><a href="https://docs.ag-ui.com/">AG-UI</a> — agent-to-user interaction protocol.</li>
 </ul>
-<h2 id="open-source-sre--aiops-agents">Open-Source SRE &amp; AIOps Agents</h2>
+</section>
+<section class="resource-group" aria-labelledby="open-source-sre--aiops-agents">
+<h2 tabindex="-1" id="open-source-sre--aiops-agents">Open-Source SRE &amp; AIOps Agents</h2>
 <p>The fastest-moving corner of agentic DevOps: agents that diagnose clusters, investigate incidents, and remediate.</p>
 <ul>
 <li><a href="https://github.com/k8sgpt-ai/k8sgpt">k8sgpt-ai/k8sgpt</a> ⭐8.3k — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.</li>
@@ -199,7 +283,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/metalbear-co/mirrord">metalbear-co/mirrord</a> ⭐5.4k — run local processes (including coding agents) as if inside your K8s cluster — agent-friendly dev/prod bridging.</li>
 <li><a href="https://github.com/chaterm/Chaterm">chaterm/Chaterm</a> ⭐3.1k — open-source AI terminal for cloud/infrastructure management.</li>
 </ul>
-<h2 id="coding-agents--agentic-cicd">Coding Agents &amp; Agentic CI/CD</h2>
+</section>
+<section class="resource-group" aria-labelledby="coding-agents--agentic-cicd">
+<h2 tabindex="-1" id="coding-agents--agentic-cicd">Coding Agents &amp; Agentic CI/CD</h2>
 <p>The "development agents" side of the lifecycle — and the workflow machinery that turns them into 24/7 repo operators.</p>
 <ul>
 <li><a href="https://github.github.com/gh-aw/">GitHub Agentic Workflows (gh-aw)</a> — agents as "a third pillar beside CI and CD": markdown-defined workflows compiled to hardened Actions YAML, sandboxed against the "lethal trifecta" (private data + untrusted content + outbound access), with per-run/daily AI-credit caps. Source: <a href="https://github.com/github/gh-aw">github/gh-aw</a> ⭐5.4k · <a href="https://github.github.com/gh-aw/gallery/">Workflow gallery</a> · <a href="https://githubnext.com/projects/agentic-workflows/">GitHub Next project page</a> · <a href="https://github.github.com/gh-aw/introduction/architecture/">Security architecture</a>.</li>
@@ -217,7 +303,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/marcuspat/turbo-flow">marcuspat/turbo-flow</a> ⭐176 · <a href="https://www.turboflow.online/rig-lite/">Install rig-lite</a> — the rules layer for AI-written code: a fail-closed cross-model review gate (builder ≠ reviewer, verdict as required status check), git-versioned agent memory, and worktree isolation — pure bash, any harness.</li>
 <li><a href="https://vostride.com">agent-qa</a> — runs natural-language web, Android and iOS regression checks through CLI or MCP, with persistent memidex memory, validated self-improvement and step/screenshot evidence for delivery reviews; early-stage FSL-1.1-ALv2 software with competing-use restrictions and separate model/infrastructure costs. <a href="https://vostride.com/docs/agent-qa/quickstart">Quickstart</a>.</li>
 </ul>
-<h2 id="agent-frameworks--toolkits">Agent Frameworks &amp; Toolkits</h2>
+</section>
+<section class="resource-group" aria-labelledby="agent-frameworks--toolkits">
+<h2 tabindex="-1" id="agent-frameworks--toolkits">Agent Frameworks &amp; Toolkits</h2>
 <p>For building your own ops agents rather than adopting finished ones.</p>
 <ul>
 <li><a href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a> ⭐43.4k — graph-based agent orchestration.</li>
@@ -229,7 +317,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://strandsagents.dev/">Strands Agents</a> — AWS's open-source agent SDK (used in AWS's own CloudOps multi-agent samples).</li>
 <li><a href="https://github.com/aws-samples/sample-cloudops-multi-agent-platform">aws-samples/sample-cloudops-multi-agent-platform</a> — hierarchical multi-agent CloudOps reference on Bedrock AgentCore.</li>
 </ul>
-<h2 id="mcp-cloud--infrastructure">MCP: Cloud &amp; Infrastructure</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-cloud--infrastructure">
+<h2 tabindex="-1" id="mcp-cloud--infrastructure">MCP: Cloud &amp; Infrastructure</h2>
 <p>Official-first MCP servers for cloud providers and IaC.</p>
 <ul>
 <li><a href="https://github.com/aws/agent-toolkit-for-aws">aws/agent-toolkit-for-aws</a> ⭐2.9k — the current official AWS MCP/skills/plugins toolkit (IAM-aware, CloudWatch/CloudTrail audit).</li>
@@ -246,7 +336,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://www.pulumi.com/docs/ai/mcp-server/">Pulumi MCP Server</a> — hosted Pulumi Cloud automation.</li>
 <li>⚠️ <a href="https://github.com/alexei-led/aws-mcp-server">alexei-led/aws-mcp-server</a> — <strong>archived</strong>; AWS CLI execution with pipes/templates in Docker. Historically influential community MCP.</li>
 </ul>
-<h2 id="mcp-kubernetes--containers">MCP: Kubernetes &amp; Containers</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-kubernetes--containers">
+<h2 tabindex="-1" id="mcp-kubernetes--containers">MCP: Kubernetes &amp; Containers</h2>
 <ul>
 <li><a href="https://github.com/containers/kubernetes-mcp-server">containers/kubernetes-mcp-server</a> ⭐2.2k — K8s + OpenShift operations with a read-only mode and production guide.</li>
 <li><a href="https://github.com/skyhook-io/radar">skyhook-io/radar</a> ⭐3.8k — open-source Kubernetes UI with built-in MCP server for AI-assisted operations.</li>
@@ -261,7 +353,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/manusa/podman-mcp-server">manusa/podman-mcp-server</a> — Podman, pods included.</li>
 <li><a href="https://github.com/docker/hub-mcp">docker/hub-mcp</a> &amp; <a href="https://github.com/docker/mcp-registry">docker/mcp-registry</a> — Docker Hub workflows; verified MCP registry/catalog.</li>
 </ul>
-<h2 id="mcp-observability--incident-response">MCP: Observability &amp; Incident Response</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-observability--incident-response">
+<h2 tabindex="-1" id="mcp-observability--incident-response">MCP: Observability &amp; Incident Response</h2>
 <ul>
 <li><a href="https://github.com/grafana/mcp-grafana">grafana/mcp-grafana</a> ⭐3.6k — dashboards, incidents, datasources, and Prometheus/Alertmanager.</li>
 <li><a href="https://github.com/getsentry/toolkit">getsentry/toolkit</a> ⭐931 — home of Sentry's MCP (error tracking for human-in-the-loop debugging agents; formerly <code>sentry-mcp</code>).</li>
@@ -277,7 +371,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li>⚠️ <a href="https://github.com/dynatrace-oss/dynatrace-mcp">dynatrace-oss/dynatrace-mcp</a> — <strong>archived 2026</strong>; still referenced widely but no longer maintained.</li>
 <li>⚠️ <a href="https://github.com/PagerDuty/pagerduty-mcp-server">PagerDuty/pagerduty-mcp-server</a> — <strong>archived</strong>; PagerDuty's incident MCP has moved to product-managed surfaces.</li>
 </ul>
-<h2 id="mcp-cicd--version-control">MCP: CI/CD &amp; Version Control</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-cicd--version-control">
+<h2 tabindex="-1" id="mcp-cicd--version-control">MCP: CI/CD &amp; Version Control</h2>
 <ul>
 <li><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a> ⭐33.7k — GitHub's official MCP (repos, issues, PRs, Actions).</li>
 <li><a href="https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/">GitLab MCP server</a> — GitLab-hosted MCP endpoint.</li>
@@ -291,7 +387,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/Tiberriver256/mcp-server-azure-devops">Tiberriver256/mcp-server-azure-devops</a> ⭐394 — community Azure DevOps MCP.</li>
 <li>⚠️ <a href="https://github.com/ko1ynnky/github-actions-mcp-server">ko1ynnky/github-actions-mcp-server</a> — <strong>archived</strong>; GitHub Actions interaction.</li>
 </ul>
-<h2 id="mcp-security--agent-safety">MCP: Security &amp; Agent Safety</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-security--agent-safety">
+<h2 tabindex="-1" id="mcp-security--agent-safety">MCP: Security &amp; Agent Safety</h2>
 <ul>
 <li><a href="https://owasp.org/www-project-mcp-top-10/">OWASP MCP Top 10</a> — the risk framework for MCP-powered agentic pipelines.</li>
 <li><a href="https://github.com/snyk/agent-scan">snyk/agent-scan</a> ⭐3.1k — security scanner for AI agents, MCP servers, and agent skills.</li>
@@ -306,7 +404,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/BurtTheCoder/mcp-shodan">BurtTheCoder/mcp-shodan</a> &amp; <a href="https://github.com/BurtTheCoder/mcp-virustotal">mcp-virustotal</a> — OSINT/threat-intel lookups.</li>
 <li><a href="https://github.com/nolabs-ai/nono">nono (nolabs)</a> — agent sandboxing CLI for local agent workloads (featured on <a href="https://agenticdevops.fm/episodes/ai-agent-sandboxing-with-nono">Agentic DevOps E13</a>).</li>
 </ul>
-<h2 id="mcp-data-platform--finops">MCP: Data Platform &amp; FinOps</h2>
+</section>
+<section class="resource-group" aria-labelledby="mcp-data-platform--finops">
+<h2 tabindex="-1" id="mcp-data-platform--finops">MCP: Data Platform &amp; FinOps</h2>
 <ul>
 <li><a href="https://github.com/googleapis/mcp-toolbox">googleapis/mcp-toolbox</a> ⭐16.7k — MCP Toolbox for Databases.</li>
 <li><a href="https://github.com/bytebase/dbhub">bytebase/dbhub</a> ⭐3.7k — universal SQL MCP (Postgres, MySQL, SQL Server, SQLite; read-only mode, row limits).</li>
@@ -317,7 +417,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/infracost/infracost">infracost/infracost</a> ⭐12.6k — cloud cost estimates in CLIs, CI/CD, and coding agents ("shift FinOps left").</li>
 <li><a href="https://github.com/azmartone67/dchub-mcp-server">azmartone67/dchub-mcp-server</a> — remote MCP for data-center &amp; grid-power intelligence (DCPI across 300+ markets); free to start at <a href="https://dchub.cloud/connect?utm_source=adventurewave-agentic-devops&amp;utm_medium=listing&amp;utm_campaign=directories">https://dchub.cloud/connect?utm_source=adventurewave-agentic-devops&amp;utm_medium=listing&amp;utm_campaign=directories</a> (endpoint <a href="https://dchub.cloud/mcp">https://dchub.cloud/mcp</a>).</li>
 </ul>
-<h2 id="agent-skills-ecosystems">Agent Skills Ecosystems</h2>
+</section>
+<section class="resource-group" aria-labelledby="agent-skills-ecosystems">
+<h2 tabindex="-1" id="agent-skills-ecosystems">Agent Skills Ecosystems</h2>
 <p>Portable skill packs agents load on demand — the fastest-growing layer of 2026.</p>
 <ul>
 <li><a href="https://github.com/anthropics/skills">anthropics/skills</a> ⭐181.8k — the Agent Skills standard + official Anthropic pack.</li>
@@ -329,7 +431,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/antonbabenko/terraform-skill">antonbabenko/terraform-skill</a> — Terraform prompt/workflow skill.</li>
 <li><a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops#install-skills-into-your-coding-agent">DevOpsAIguru123 skill installer</a> — one command installs 360+ official skills into Claude Code/Cursor/Codex/VS Code.</li>
 </ul>
-<h2 id="platforms--products">Platforms &amp; Products</h2>
+</section>
+<section class="resource-group" aria-labelledby="platforms--products">
+<h2 tabindex="-1" id="platforms--products">Platforms &amp; Products</h2>
 <ul>
 <li><a href="https://github.com/agenticsorg/devops">Agentic DevOps (agenticsorg)</a> — open-source autonomous DevOps platform on the OpenAI Agents SDK (AWS + GitHub, live demo at <a href="https://agentic-devops.fly.dev">agentic-devops.fly.dev</a>); <code>pip install agentic-devops</code>.</li>
 <li><a href="https://opsera.ai/">Opsera Agentic DevOps</a> — unified DevOps platform with agentic pipelines and compliance automation.</li>
@@ -340,7 +444,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://www.cloudbees.com/agentic-devops-world">CloudBees Agentic DevOps World</a> — 2026 world roadshow on agentic DevOps.</li>
 <li><a href="https://blog.cloudgeni.ai/10-best-ai-agents-for-cloud-infrastructure-management-in-2026">10 Best AI Agents for Cloud Infrastructure 2026 — CloudGeni</a> — vendor comparison across IaC support, remediation, incident response.</li>
 </ul>
-<h2 id="podcasts-talks--video">Podcasts, Talks &amp; Video</h2>
+</section>
+<section class="resource-group" aria-labelledby="podcasts-talks--video">
+<h2 tabindex="-1" id="podcasts-talks--video">Podcasts, Talks &amp; Video</h2>
 <p><strong>Podcast: <a href="https://agenticdevops.fm">Agentic DevOps — AI Engineering for Infrastructure</a></strong> (Bret Fisher, since May 2025 — "real-world AI agents for DevOps without the hand-wavy hype"). Full extracted episode index:</p>
 <table>
 <thead>
@@ -447,7 +553,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://developer.microsoft.com/en-us/reactor/events/26634/">The future of software creation with Agentic DevOps — Microsoft Reactor</a> — recorded talk, Copilot + agents across the SDLC.</li>
 <li><a href="https://www.youtube.com/watch?v=Pz-KqJHP5JE">Microsoft's NEW AI Agentic DevOps — FiraX AI (YouTube)</a> — accessible overview of the Microsoft vision.</li>
 </ul>
-<h2 id="articles--reports">Articles &amp; Reports</h2>
+</section>
+<section class="resource-group" aria-labelledby="articles--reports">
+<h2 tabindex="-1" id="articles--reports">Articles &amp; Reports</h2>
 <ul>
 <li><a href="https://dora.dev/dora-report-2025/">DORA: State of AI-assisted Software Development 2025</a> — AI as an <strong>amplifier</strong> of existing org strengths/weaknesses; unstable AI adoption correlates with <em>reduced</em> throughput and stability. (<a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">Google Cloud announcement</a>, <a href="https://dora.dev/ai/gen-ai-report/">DORA gen-AI research</a>, <a href="https://dora.dev/insights/">insights</a>)</li>
 <li><a href="https://opsera.ai/resources/report/ai-coding-impact-2026-benchmark-report">Opsera 2026 Benchmark Report: AI coding impact</a> — 90% of enterprise teams use AI in the SDLC; PR review time 4.6× longer; 21% of AI licenses underutilized.</li>
@@ -459,14 +567,18 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://developers.redhat.com/articles/operationalize-ai-agents-on-openshift-with-kubernetes-primitives">Red Hat: Operationalize AI agents on OpenShift</a> — K8s primitives for manageable AIOps.</li>
 <li><a href="https://aiagentsearch.ai/ai-sre-agents-compared.html">AIAgentSearch.ai: AI SRE Agents Compared</a> — Independent comparison of 14 AI SRE agents on what each can change in production and who must approve it.</li>
 </ul>
-<h2 id="communities">Communities</h2>
+</section>
+<section class="resource-group" aria-labelledby="communities">
+<h2 tabindex="-1" id="communities">Communities</h2>
 <ul>
 <li><a href="https://discord.gg/ZSPktpB3eW">Agentic DevOps Discord</a> — from the awesome-devops-mcp maintainers.</li>
 <li><a href="https://discord.gg/devops">DevOps Discord (Bret Fisher)</a> — broader community behind the podcast.</li>
 <li><a href="https://bit.ly/kagentdiscord">kagent Discord</a> — cloud-native agentic AI community.</li>
 <li><a href="https://bretfisher.com/gasa-workshop/">Bret's free GitHub security workshop (gasa)</a> — hands-on repo/workflow hardening against supply-chain attacks.</li>
 </ul>
-<h2 id="safety-first">Safety First</h2>
+</section>
+<section class="resource-group" aria-labelledby="safety-first">
+<h2 tabindex="-1" id="safety-first">Safety First</h2>
 <p>Agentic DevOps agents can change infrastructure. Ground rules distilled from the sources above:</p>
 <ol type="1">
 <li><strong>Read-only or proposal mode first</strong> — gh-aw's <code>staged: true</code>, read-only MCP modes (K8s, DBHub, Flux), and approval gates before any write.</li>
@@ -475,7 +587,9 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><strong>Scope credentials per agent</strong> — diagnosis agents get read-only; remediation agents get namespace-scoped writes; secrets via Doppler/Vault MCPs, never in prompts.</li>
 <li><strong>Record everything</strong> — black-box recorder / compliance evidence packets for every production-adjacent run (see the <a href="https://owasp.org/www-project-mcp-top-10/">OWASP MCP Top 10</a> and <a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops/blob/main/docs/safety-model.md">DevOpsAIguru123's safety model</a>).</li>
 </ol>
-<h2 id="related-awesome-lists">Related Awesome Lists</h2>
+</section>
+<section class="resource-group" aria-labelledby="related-awesome-lists">
+<h2 tabindex="-1" id="related-awesome-lists">Related Awesome Lists</h2>
 <ul>
 <li><a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> — scored, official-first catalog with CI auditing and skill installer (80+ entries).</li>
 <li><a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — MCP servers for DevOps practitioners.</li>
@@ -486,15 +600,44 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <li><a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a> ⭐40.1k — Copilot instructions/agents/skills.</li>
 <li><a href="https://github.com/hesreallyhim/awesome-claude-code">hesreallyhim/awesome-claude-code</a> ⭐55.9k — Claude Code resources.</li>
 </ul>
-<h2 id="contributing">Contributing</h2>
+</section>
+<section class="resource-group" aria-labelledby="contributing">
+<h2 tabindex="-1" id="contributing">Contributing</h2>
 <p>PRs welcome. Requirements: (1) the link must be live and relevant to <em>agentic</em> DevOps — not generic AIOps or plain automation; (2) one-line operator-focused description; (3) note archived status if applicable. See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
-<h2 id="license">License</h2>
+</section>
+<section class="resource-group" aria-labelledby="license">
+<h2 tabindex="-1" id="license">License</h2>
 <p><a href="LICENSE">MIT</a></p>
+      </section>
+    </div>
+  </div>
+  <details class="directory-notes">
+    <summary>About this directory</summary>
+
+<p><a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a></p>
+<blockquote>
+<p><strong>Web:</strong> <a href="https://agenticdevops.online">agenticdevops.online</a> — this list as a website (Vercel; rebuild with <code>scripts/build-site.sh</code> after editing this README).</p>
+</blockquote>
+<p>A curated list of <strong>Agentic DevOps</strong> resources — the shift from deterministic, script-driven DevOps to autonomous AI agents that reason, act on infrastructure, self-correct, and collaborate with humans across the software delivery lifecycle.</p>
+<p>Curated from six seed sources, then extended with independent web, GitHub, and YouTube research. <strong>Every GitHub link was verified against the live API on 2026-10-17</strong> (archived/moved repos were caught and handled — see the ⚠️ notes). Star counts are ⭐ as of that date.</p>
+<p><strong>🌐 Web directory:</strong> <a href="https://awesome-agentic-devops.vercel.app">awesome-agentic-devops.vercel.app</a> — this list as a searchable, filterable single-page site.</p>
+<p><strong>Sources:</strong> <a href="https://agenticdevops.fm">agenticdevops.fm</a> · <a href="https://opsera.ai/blog/what-is-agentic-devops">Opsera: What is Agentic DevOps?</a> · <a href="https://github.com/agenticsorg/devops">agenticsorg/devops</a> · <a href="https://super-agentic.ai/agentic-devops">super-agentic.ai</a> · <a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> · <a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — plus DORA, Microsoft/GitHub, Harness, StackOne, and the open-source SRE-agent ecosystem.</p>
+</details>
+</section>
 </main>
-<footer>
-  Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a> ·
-  <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">Source &amp; contributions</a> · MIT license ·
-  Every GitHub link verified 2026-10-17 · List updated: 2026-12-05
+<footer class="site-footer">
+  <div class="footer-inner page-width">
+    <div>
+      <p class="footer-title">Awesome Agentic DevOps</p>
+      <p>Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a></p>
+      <p class="footer-note">List updated <time datetime="2026-12-05">2026-12-05</time></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">Source &amp; contributions</a>
+      <a href="#license">MIT license</a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

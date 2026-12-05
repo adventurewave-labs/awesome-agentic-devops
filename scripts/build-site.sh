@@ -12,9 +12,11 @@ mkdir -p docs
 # Keep LICENSE / CONTRIBUTING.md reachable from the Pages site (README links relatively)
 cp -f LICENSE CONTRIBUTING.md docs/
 
-pandoc README.md -f gfm -t html5 --wrap=none -o docs/_body.html
+build_dir=$(mktemp -d docs/.site-build.XXXXXX)
+trap 'rm -rf -- "$build_dir"' EXIT
+pandoc README.md -f gfm -t html5 --wrap=none --lua-filter=scripts/site-layout.lua -o "$build_dir/body.html"
 
-cat > docs/_head.html <<'HEAD'
+cat > "$build_dir/head.html" <<'HEAD'
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,7 +24,7 @@ cat > docs/_head.html <<'HEAD'
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome Agentic DevOps — AI Agents, MCP Servers &amp; SRE Agents</title>
 <meta name="description" content="Curated, link-verified map of agentic DevOps: open-source SRE agents, MCP servers, coding agents, agentic CI/CD, frameworks, protocols, and research.">
-<meta name="theme-color" content="#0d9488">
+<meta name="theme-color" content="#12221e">
 <link rel="canonical" href="https://agenticdevops.online/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="website">
@@ -86,58 +88,49 @@ cat > docs/_head.html <<'HEAD'
   ]
 }
 </script>
-<style>
-:root {
-  --bg: #ffffff; --fg: #1e293b; --muted: #64748b; --accent: #0d9488;
-  --border: #e2e8f0; --code-bg: #f1f5f9; --link: #0d9488;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --accent: #2dd4bf;
-    --border: #1e293b; --code-bg: #1e293b; --link: #2dd4bf; }
-}
-* { box-sizing: border-box; }
-body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--fg); }
-.topbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--bg); border-bottom: 1px solid var(--border); }
-.topbar .brand { font-weight: 700; color: var(--accent); text-decoration: none; font-size: 15px; }
-.topbar .gh { color: var(--muted); text-decoration: none; font-size: 14px; }
-main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
-h1 { font-size: 2rem; line-height: 1.25; margin: 8px 0 12px; }
-h2 { font-size: 1.4rem; margin-top: 2.2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
-h3 { font-size: 1.1rem; margin-top: 1.6em; }
-a { color: var(--link); }
-h2 a, h3 a { color: inherit; text-decoration: none; }
-img { max-width: 100%; height: auto; }
-table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
-th, td { border: 1px solid var(--border); padding: 6px 12px; text-align: left; font-size: 14px; }
-th { background: var(--code-bg); }
-code { background: var(--code-bg); border-radius: 4px; padding: 1px 5px; font-size: 0.9em; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--accent); background: var(--code-bg); border-radius: 0 6px 6px 0; color: var(--fg); }
-hr { border: none; border-top: 1px solid var(--border); margin: 2.5em 0; }
-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; text-align: center; padding: 24px 20px 40px; }
-</style>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="preload" href="assets/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/demo-showcase.css">
+<script src="assets/directory.js" defer></script>
 </head>
-<body>
-<nav class="topbar">
-  <a class="brand" href="/">❯ agenticdevops.online</a>
-  <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
-</nav>
-<main>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="topbar page-width" aria-label="Main">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Agentic DevOps</span></a>
+    <div class="topbar-links">
+      <a href="#resources">Resources</a>
+      <a href="#demos">Demos</a>
+      <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>
+<main class="page-width" id="main" tabindex="-1">
 HEAD
 
-cat > docs/_foot.html <<'FOOT'
+cat > "$build_dir/foot.html" <<'FOOT'
 </main>
-<footer>
-  Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a> ·
-  <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">Source &amp; contributions</a> · MIT license ·
-  Every GitHub link verified 2026-10-17 · List updated: {{LAST_UPDATED}}
+<footer class="site-footer">
+  <div class="footer-inner page-width">
+    <div>
+      <p class="footer-title">Awesome Agentic DevOps</p>
+      <p>Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a></p>
+      <p class="footer-note">List updated <time datetime="{{LAST_UPDATED}}">{{LAST_UPDATED}}</time></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">Source &amp; contributions</a>
+      <a href="#license">MIT license</a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>
 FOOT
 
-cat docs/_head.html docs/_body.html docs/_foot.html > docs/index.html
-sed "s|{{LAST_UPDATED}}|$LAST_UPDATED|" docs/index.html > docs/.index.html.tmp && mv docs/.index.html.tmp docs/index.html
-rm docs/_head.html docs/_body.html docs/_foot.html
+cat "$build_dir/head.html" "$build_dir/body.html" "$build_dir/foot.html" |
+  sed "s|{{LAST_UPDATED}}|$LAST_UPDATED|g" > "$build_dir/index.html"
+mv "$build_dir/index.html" docs/index.html
 
 cat > docs/sitemap.xml <<SITEMAP
 <?xml version="1.0" encoding="UTF-8"?>
