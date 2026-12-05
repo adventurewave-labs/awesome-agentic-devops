@@ -369,6 +369,20 @@ code {
 .footer-inner nav { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 .footer-inner a { color: var(--night-text); }
 
+.footer-ecosystem {
+  flex-basis: 100%;
+  padding-block-start: 18px;
+  border-block-start: 1px solid #c2d0c240;
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+.footer-ecosystem p {
+  flex-basis: 100%;
+  color: var(--night-muted);
+  font-weight: 700;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .hero-copy { animation: hero-in 510ms cubic-bezier(.2, .7, .2, 1) both; }
   @keyframes hero-in {
