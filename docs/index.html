@@ -83,7 +83,15 @@ body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI",
 .topbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .topbar .brand { font-weight: 700; color: var(--accent); text-decoration: none; font-size: 15px; }
 .topbar .gh { color: var(--muted); text-decoration: none; font-size: 14px; }
-main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+.topbar-links { display: flex; align-items: center; gap: clamp(10px, 3vw, 24px); white-space: nowrap; }
+.topbar .demo-nav-link { display: inline-flex; align-items: center; min-height: 44px; margin-block: -8px; color: var(--fg); font-size: 14px; font-weight: 700; text-decoration: none; }
+.topbar .demo-nav-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+main { max-width: 1160px; margin: 0 auto; padding: 32px 20px 64px; }
+.directory-copy { max-width: 840px; margin-inline: auto; overflow-wrap: anywhere; }
+@media (max-width: 380px) {
+  .topbar { padding-inline: 12px; }
+  .topbar .brand { font-size: 14px; }
+}
 h1 { font-size: 2rem; line-height: 1.25; margin: 8px 0 12px; }
 h2 { font-size: 1.4rem; margin-top: 2.2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
 h3 { font-size: 1.1rem; margin-top: 1.6em; }
@@ -98,13 +106,18 @@ blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--acce
 hr { border: none; border-top: 1px solid var(--border); margin: 2.5em 0; }
 footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; text-align: center; padding: 24px 20px 40px; }
 </style>
+<link rel="stylesheet" href="assets/demo-showcase.css">
 </head>
 <body>
-<nav class="topbar">
+<nav class="topbar" aria-label="Main">
   <a class="brand" href="/">❯ agenticdevops.online</a>
-  <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
+  <div class="topbar-links">
+    <a class="demo-nav-link" href="#demos">Demos</a>
+    <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
+  </div>
 </nav>
 <main>
+<div class="directory-copy">
 <p align="center"><img src="assets/banner.svg" alt="Awesome Agentic DevOps banner — curated star over a conveyor of resource categories" width="100%"></p>
 
 <h1 id="awesome-agentic-devops">Awesome Agentic DevOps</h1>
@@ -116,6 +129,77 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <p>Curated from six seed sources, then extended with independent web, GitHub, and YouTube research. <strong>Every GitHub link was verified against the live API on 2026-10-17</strong> (archived/moved repos were caught and handled — see the ⚠️ notes). Star counts are ⭐ as of that date.</p>
 <p><strong>🌐 Web directory:</strong> <a href="https://awesome-agentic-devops.vercel.app">awesome-agentic-devops.vercel.app</a> — this list as a searchable, filterable single-page site.</p>
 <p><strong>Sources:</strong> <a href="https://agenticdevops.fm">agenticdevops.fm</a> · <a href="https://opsera.ai/blog/what-is-agentic-devops">Opsera: What is Agentic DevOps?</a> · <a href="https://github.com/agenticsorg/devops">agenticsorg/devops</a> · <a href="https://super-agentic.ai/agentic-devops">super-agentic.ai</a> · <a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> · <a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — plus DORA, Microsoft/GitHub, Harness, StackOne, and the open-source SRE-agent ecosystem.</p>
+</div>
+<section class="demo-showcase" id="demos" aria-labelledby="demos-title" tabindex="-1">
+  <header class="demo-heading">
+    <h2 id="demos-title">Agentic&nbsp;DevOps demos</h2>
+    <p>Explore five projects from <a href="https://adventurewavelabs.space/">AdventureWave Labs</a>, from the first Kubernetes alert to a verified cloud cost fix.</p>
+  </header>
+
+  <article class="demo-feature demo-link-card">
+    <div class="demo-feature-copy">
+      <p class="demo-category">Kubernetes remediation</p>
+      <h3>Agentic DevOps Extravaganza</h3>
+      <p>Follow K8sGPT and kubectl through a recorded remediation run on a simulated cluster. The rescan went from eight findings to zero.</p>
+      <a class="demo-action demo-action-primary" href="https://agentic-devops-extravaganza.vercel.app/" aria-label="Open demo: Agentic DevOps Extravaganza">Open demo</a>
+    </div>
+    <figure class="demo-recording">
+      <figcaption>Recorded Kubernetes run</figcaption>
+      <img src="assets/demos/kubernetes-remediation.webp" width="924" height="624" loading="lazy" decoding="async" alt="Terminal capture from the Kubernetes remediation run">
+    </figure>
+  </article>
+
+  <div class="demo-grid">
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/aops-pipeline.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <p class="demo-category">Incident response</p>
+        <h3>A.O.P.S. SRE Pipeline</h3>
+        <p>Fire a sandbox alert and watch Prometheus, n8n and Popeye turn it into a remediation runbook in Slack.</p>
+        <a class="demo-action" href="https://aops-sre-pipeline.vercel.app/" aria-label="Open demo: A.O.P.S. SRE Pipeline">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/moor-drift.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <p class="demo-category">Configuration drift</p>
+        <h3>Moor</h3>
+        <p>Watch a Docker Compose stack drift from its declared state, then see Moor detect and repair the changes.</p>
+        <a class="demo-action" href="https://moor-devops-demo.vercel.app/" aria-label="Open demo: Moor">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/gitops-rollout.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <p class="demo-category">Progressive delivery</p>
+        <h3>GitOps Progressive Delivery</h3>
+        <p>Follow a canary rollout as it breaches a Prometheus SLO and Argo Rollouts sends traffic back to the stable release.</p>
+        <a class="demo-action" href="https://gitops-progressive-delivery-demo.vercel.app/" aria-label="Open demo: GitOps Progressive Delivery">Open demo</a>
+      </div>
+    </article>
+
+    <article class="demo-card demo-link-card">
+      <div class="demo-card-media">
+        <img src="assets/demos/cloudtrim-audit.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="demo-card-copy">
+        <p class="demo-category">Cloud cost optimization</p>
+        <h3>CloudTrim</h3>
+        <p>Trace an AWS audit in an emulator from waste findings and remediation to verified before-and-after costs.</p>
+        <a class="demo-action" href="https://cloud-trim-demo.vercel.app/" aria-label="Open demo: CloudTrim">Open demo</a>
+      </div>
+    </article>
+  </div>
+</section>
+<div class="directory-copy">
 <h2 id="contents">Contents</h2>
 <ul>
 <li><a href="#what-is-agentic-devops">What is Agentic DevOps?</a></li>
@@ -490,6 +574,7 @@ footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13
 <p>PRs welcome. Requirements: (1) the link must be live and relevant to <em>agentic</em> DevOps — not generic AIOps or plain automation; (2) one-line operator-focused description; (3) note archived status if applicable. See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
 <h2 id="license">License</h2>
 <p><a href="LICENSE">MIT</a></p>
+</div>
 </main>
 <footer>
   Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a> ·

@@ -100,7 +100,15 @@ body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI",
 .topbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--bg); border-bottom: 1px solid var(--border); }
 .topbar .brand { font-weight: 700; color: var(--accent); text-decoration: none; font-size: 15px; }
 .topbar .gh { color: var(--muted); text-decoration: none; font-size: 14px; }
-main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+.topbar-links { display: flex; align-items: center; gap: clamp(10px, 3vw, 24px); white-space: nowrap; }
+.topbar .demo-nav-link { display: inline-flex; align-items: center; min-height: 44px; margin-block: -8px; color: var(--fg); font-size: 14px; font-weight: 700; text-decoration: none; }
+.topbar .demo-nav-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+main { max-width: 1160px; margin: 0 auto; padding: 32px 20px 64px; }
+.directory-copy { max-width: 840px; margin-inline: auto; overflow-wrap: anywhere; }
+@media (max-width: 380px) {
+  .topbar { padding-inline: 12px; }
+  .topbar .brand { font-size: 14px; }
+}
 h1 { font-size: 2rem; line-height: 1.25; margin: 8px 0 12px; }
 h2 { font-size: 1.4rem; margin-top: 2.2em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
 h3 { font-size: 1.1rem; margin-top: 1.6em; }
@@ -115,16 +123,22 @@ blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--acce
 hr { border: none; border-top: 1px solid var(--border); margin: 2.5em 0; }
 footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13.5px; text-align: center; padding: 24px 20px 40px; }
 </style>
+<link rel="stylesheet" href="assets/demo-showcase.css">
 </head>
 <body>
-<nav class="topbar">
+<nav class="topbar" aria-label="Main">
   <a class="brand" href="/">❯ agenticdevops.online</a>
-  <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
+  <div class="topbar-links">
+    <a class="demo-nav-link" href="#demos">Demos</a>
+    <a class="gh" href="https://github.com/adventurewave-labs/awesome-agentic-devops">GitHub ↗</a>
+  </div>
 </nav>
 <main>
+<div class="directory-copy">
 HEAD
 
 cat > docs/_foot.html <<'FOOT'
+</div>
 </main>
 <footer>
   Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a> ·
@@ -135,8 +149,26 @@ cat > docs/_foot.html <<'FOOT'
 </html>
 FOOT
 
-cat docs/_head.html docs/_body.html docs/_foot.html > docs/index.html
-sed "s|{{LAST_UPDATED}}|$LAST_UPDATED|" docs/index.html > docs/.index.html.tmp && mv docs/.index.html.tmp docs/index.html
+# Insert the web-only showcase before the directory's table of contents.
+# Assemble into a temporary file so a failed generation keeps the previous page.
+test -s scripts/demo-showcase.html
+awk -v last_updated="$LAST_UPDATED" '
+  FILENAME == ARGV[2] { showcase = showcase $0 ORS; next }
+  FILENAME == ARGV[3] && /^<h2 id="contents">/ {
+    print "</div>"
+    printf "%s", showcase
+    print "<div class=\"directory-copy\">"
+    inserted++
+  }
+  { gsub(/[{][{]LAST_UPDATED[}][}]/, last_updated); print }
+  END {
+    if (inserted != 1) {
+      print "Expected exactly one Contents heading for the demo showcase" > "/dev/stderr"
+      exit 1
+    }
+  }
+' docs/_head.html scripts/demo-showcase.html docs/_body.html docs/_foot.html > docs/.index.html.tmp
+mv docs/.index.html.tmp docs/index.html
 rm docs/_head.html docs/_body.html docs/_foot.html
 
 cat > docs/sitemap.xml <<SITEMAP
