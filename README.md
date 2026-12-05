@@ -82,6 +82,7 @@ The interoperability layer that made agentic DevOps practical ([StackOne landsca
 The fastest-moving corner of agentic DevOps: agents that diagnose clusters, investigate incidents, and remediate.
 
 - [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) ⭐8.3k — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.
+- [Agentic DevOps Extravaganza](https://agentic-devops-extravaganza.vercel.app/#remediate-demo) — recorded Kubernetes remediation with K8sGPT and real `kubectl` writes against a simulated cluster, with eight findings before the fixes and zero on rescan.
 - [HolmesGPT/holmesgpt](https://github.com/HolmesGPT/holmesgpt) ⭐3.6k — CNCF Sandbox SRE agent for investigating production incidents and root causes across K8s, VMs, clouds, and databases (originated at Robusta).
 - [keephq/keep](https://github.com/keephq/keep) ⭐12.4k — open-source AIOps and alert-management platform.
 - [robusta-dev/robusta](https://github.com/robusta-dev/robusta) ⭐3.1k — smarter Prometheus alerts for Kubernetes: grouping, AI enrichment, automatic remediation.
