@@ -140,6 +140,24 @@
   object-fit: cover;
 }
 
+.demo-evidence {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  gap: .45rem;
+  padding: clamp(14px, 2.1vw, 22px);
+  border-bottom: 1px solid var(--demo-line);
+  background: #0c1617;
+  color: var(--demo-muted);
+  font-size: .875rem;
+}
+
+.demo-evidence strong {
+  color: var(--demo-accent);
+  font: 700 clamp(1.75rem, 3vw, 2.75rem)/1 var(--display);
+}
+
 .demo-card-copy {
   display: flex;
   flex: 1;
@@ -203,6 +221,35 @@
 
 .demo-card .demo-action {
   margin-top: auto;
+}
+
+.demo-secondary {
+  position: relative;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--demo-muted);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.demo-secondary:hover,
+.demo-secondary:focus-visible {
+  color: var(--demo-text);
+}
+
+@media (min-width: 541px) {
+  .demo-card-bridge {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  }
+
+  .demo-card-bridge .demo-card-media {
+    border-bottom: 0;
+    border-right: 1px solid var(--demo-line);
+  }
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
