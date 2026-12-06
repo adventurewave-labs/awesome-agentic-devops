@@ -146,6 +146,8 @@ cat > docs/sitemap.xml <<SITEMAP
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>$SITE_URL/</loc><lastmod>$LAST_UPDATED</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>$SITE_URL/demos/gitops-canary-rollback/</loc></url>
+<url><loc>$SITE_URL/demos/kubernetes-incident-remediation/</loc></url>
 </urlset>
 SITEMAP
 
@@ -154,7 +156,7 @@ echo "Built docs/index.html + docs/sitemap.xml (lastmod $LAST_UPDATED)"
 # The legacy domain is allowed only in Vercel's host-redirect rules.
 legacy_status=0
 legacy_matches=$(grep -R -n 'agentic-devops\.online' \
-  README.md scripts docs/assets docs/index.html docs/llms.txt docs/robots.txt docs/sitemap.xml) \
+  README.md scripts docs/assets docs/demos docs/index.html docs/llms.txt docs/robots.txt docs/sitemap.xml) \
   || legacy_status=$?
 if (( legacy_status > 1 )); then
   echo "Canonical-domain guard failed to scan the generated site" >&2
