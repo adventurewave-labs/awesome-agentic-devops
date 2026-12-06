@@ -122,6 +122,16 @@ cat > "$build_dir/foot.html" <<'FOOT'
       <a href="#license">MIT license</a>
       <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </nav>
+    <nav class="footer-ecosystem" aria-labelledby="footer-ecosystem-label">
+      <p id="footer-ecosystem-label">AdventureWave Ecosystem</p>
+      <a href="https://www.adventurewavelabs.space/">adventurewavelabs.space</a>
+      <a href="https://www.adventureonthewave.com/">adventureonthewave.com</a>
+      <a href="https://creandotumatrix.com/">creandotumatrix.com</a>
+      <a href="https://www.agenticplatformengineering.com/">agenticplatformengineering.com</a>
+      <a href="https://www.turboflow.online/">turboflow.online</a>
+      <a href="https://www.turbo-rig.com/">turbo-rig.com</a>
+      <a href="https://www.marcuspatman.space/">marcuspatman.space</a>
+    </nav>
   </div>
 </footer>
 </body>
