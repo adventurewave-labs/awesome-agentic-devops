@@ -278,3 +278,24 @@
 @media (max-width: 540px) {
   .demo-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+.demo-detail {
+  --demo-accent: var(--lime);
+  --demo-bg: var(--night);
+  --demo-line: var(--edge);
+  width: min(100% - 2rem, 56rem);
+  margin: clamp(2rem, 6vw, 5rem) auto;
+}
+.demo-detail .demo-back { display: inline-block; margin-bottom: 2rem; }
+.demo-detail h1 {
+  margin: .45rem 0;
+  font: 700 clamp(3rem, 7vw, 6.5rem)/.96 var(--display);
+}
+.demo-detail .demo-lead { font-size: clamp(1.1rem, 2.2vw, 1.4rem); max-width: 55ch; }
+.demo-detail figure { margin: 2rem 0; }
+.demo-detail img { display: block; max-width: 100%; height: auto; border: 1px solid var(--edge); }
+.demo-detail-actions { display: flex; gap: 12px 20px; align-items: center; flex-wrap: wrap; margin-top: 1.3rem; }
+.demo-detail-actions .demo-action { background: var(--lime); color: var(--night); }
+.demo-detail dl > div { padding: 1rem 0; border-top: 1px solid var(--edge); }
+.demo-detail dt { font-weight: 700; }
+.demo-detail dd { margin: .35rem 0 0; max-width: 68ch; }

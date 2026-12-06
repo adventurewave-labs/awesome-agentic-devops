@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitOps Canary Rollback Demo | Agentic DevOps</title>
+  <meta name="description" content="Replay a Kubernetes canary failure. Prometheus detects the breach, Argo Rollouts restores stable traffic, and GLM writes a diagnosis.">
+  <link rel="canonical" href="https://agenticdevops.online/demos/gitops-canary-rollback/">
+  <meta property="og:title" content="GitOps Canary Rollback Demo">
+  <meta property="og:description" content="Watch stable traffic return about 20 seconds after analysis starts in a recorded k3s rollout.">
+  <meta property="og:url" content="https://agenticdevops.online/demos/gitops-canary-rollback/">
+  <meta property="og:image" content="https://agenticdevops.online/assets/demos/gitops-rollout.webp">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/demo-showcase.css">
+</head>
+<body>
+  <main class="demo-detail">
+    <a class="demo-back" href="/#demos">← Agentic DevOps demos</a>
+    <p class="demo-category">Progressive delivery · recorded k3s run</p>
+    <h1>GitOps canary rollback</h1>
+    <p class="demo-lead">A bad release breaches its error budget. Argo Rollouts puts traffic back on the stable revision in about 20 seconds after canary analysis starts.</p>
+    <div class="demo-detail-actions">
+      <a class="demo-action" href="https://www.adventurewavelabs.space/#first-descent">Run the 30-second replay</a>
+      <a href="https://github.com/adventurewave-labs/gitops-progressive-delivery-demo">View source and run instructions</a>
+    </div>
+    <figure>
+      <img src="/assets/demos/gitops-rollout.webp" alt="Progressive delivery dashboard from the GitOps demo" width="768" height="432">
+    </figure>
+    <dl>
+      <div><dt>Failure</dt><dd>A deliberately broken canary receives a share of requests and pushes the Prometheus error-rate check past its 1% threshold.</dd></div>
+      <div><dt>Response</dt><dd>Prometheus supplies the error metric. Argo Rollouts aborts the canary and routes traffic back to the stable revision. GLM reads the failure evidence and writes a diagnosis.</dd></div>
+      <div><dt>Observed result</dt><dd>The recorded k3s run returns traffic to stable about 20 seconds after analysis begins. The replay lets you inspect the metric breach, analysis result, and diagnosis in sequence.</dd></div>
+    </dl>
+    <p><a href="https://gitops-progressive-delivery-demo.vercel.app/">Open the full GitOps showcase</a></p>
+  </main>
+</body>
+</html>
