@@ -299,3 +299,16 @@
 .demo-detail dl > div { padding: 1rem 0; border-top: 1px solid var(--edge); }
 .demo-detail dt { font-weight: 700; }
 .demo-detail dd { margin: .35rem 0 0; max-width: 68ch; }
+
+.demo-neighbors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.demo-neighbors a {
+  color: var(--link);
+  font-weight: 650;
+  text-underline-offset: 3px;
+}
