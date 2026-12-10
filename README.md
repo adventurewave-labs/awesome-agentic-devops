@@ -240,6 +240,7 @@ Portable skill packs agents load on demand — the fastest-growing layer of 2026
 - [Opsera Agentic DevOps](https://opsera.ai/) — unified DevOps platform with agentic pipelines and compliance automation.
 - [GitHub Copilot + Azure Agentic DevOps](https://azure.microsoft.com/en-us/solutions/devops) — Microsoft's productized agentic SDLC.
 - [Harness AI DevOps Agent](https://www.harness.io/products/platform) — AI DevOps agent embedded in the Harness platform.
+- [ProPR](https://github.com/integry/propr) — runs parallel coding agents in per-task Docker containers and Git worktrees; turns labeled GitHub issues into reviewable PRs and can re-run fixes after review or CI feedback.
 - [Anyshift](https://www.anyshift.io/) — always-on AI SRE that proactively finds risks (featured on [Agentic DevOps E10](https://agenticdevops.fm/episodes/ai-sres-chat-with-your-infrastructure-with-anyshift)).
 - [Devopness](https://github.com/devopness/devopness) — AI DevOps on your cloud: one MCP, deterministic deployments.
 - [CloudBees Agentic DevOps World](https://www.cloudbees.com/agentic-devops-world) — 2026 world roadshow on agentic DevOps.
