@@ -150,7 +150,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) — Vault secrets management.
 - [opentofu/opentofu-mcp-server](https://github.com/opentofu/opentofu-mcp-server) — OpenTofu Registry docs.
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/mcp-server/) — hosted Pulumi Cloud automation.
-- ⚠️ [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) — **archived**; AWS CLI execution with pipes/templates in Docker. Historically influential community MCP.
+- ⚠️ [alexei-led/cloud-mcp-server](https://github.com/alexei-led/cloud-mcp-server) **Archived.** The former AWS MCP server is kept here for reference.
 
 ## MCP: Kubernetes & Containers
 
