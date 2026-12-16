@@ -153,7 +153,8 @@
         <h3>GitOps Progressive Delivery</h3>
         <p class="demo-category">Progressive delivery</p>
         <p>Follow a canary rollout as it breaches a Prometheus SLO and Argo Rollouts sends traffic back to the stable release.</p>
-        <a class="demo-action" href="https://www.adventurewavelabs.space/#first-descent">Run the 30-second replay</a>
+        <!-- The first replay covers code review. The second opens “Trigger the canary failure”. -->
+        <a class="demo-action" href="https://www.adventurewavelabs.space/#second-descent">Watch the canary rollback</a>
         <a class="demo-secondary" href="https://gitops-progressive-delivery-demo.vercel.app/">Open the full GitOps showcase</a>
         <a class="demo-secondary" href="demos/gitops-canary-rollback/">Read the canary rollback walkthrough</a>
       </div>
@@ -303,7 +304,7 @@
 <ul>
 <li><a href="https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure">Agentic DevOps — Microsoft Build 2025 announcement</a> — the canonical launch framing of the term.</li>
 <li><a href="https://developer.microsoft.com/blog/reimagining-every-phase-of-the-developer-lifecycle">Agentic DevOps in action: reimagining every phase of the developer lifecycle</a> — Microsoft Developer Blog, May 2025.</li>
-<li><a href="https://opsera.ai/blog/what-is-agentic-devops">What is Agentic DevOps? — Opsera</a> — three pillars (contextual reasoning, autonomous course-correction, dynamic tool orchestration) + human-in-the-loop; the AIDLC model; the PR-review bottleneck (AI code cuts PR-open time 58%, PRs sit 4.6× longer in review).</li>
+<li><a href="https://opsera.ai/blog/what-is-agentic-devops">What is Agentic DevOps? — Opsera</a> explains how teams assign tasks to agents and decide when a person needs to review the result.</li>
 <li><a href="https://www.harness.io/blog/agentic-ai-in-devops-the-architects-guide-to-autonomous-infrastructure">Agentic AI in DevOps: The Architect's Guide to Autonomous Infrastructure — Harness</a> — the <strong>C-P-A agent anatomy</strong> (Context/Perception → Memory via RAG → Reasoning via ReAct → Tool use), three adoption horizons (Augmented Operator → Agent Swarms → Autonomous SRE), and guardrails for probabilistic ops (policy-as-code, contextual permissions, black-box recorder).</li>
 <li><a href="https://super-agentic.ai/agentic-devops">Agentic DevOps — Superagentic AI</a> — theoretical framework: four pillars, agent taxonomies (Development/QA/SRE/Optimization agents), traditional-vs-agentic comparison.</li>
 <li><a href="https://www.ibm.com/think/topics/agentic-workflows">What are Agentic Workflows? — IBM</a> — agentic workflows vs. static pipelines.</li>
@@ -327,7 +328,7 @@
 </section>
 <section class="resource-group" aria-labelledby="open-source-sre--aiops-agents">
 <h2 tabindex="-1" id="open-source-sre--aiops-agents">Open-Source SRE &amp; AIOps Agents</h2>
-<p>The fastest-moving corner of agentic DevOps: agents that diagnose clusters, investigate incidents, and remediate.</p>
+<p>These tools inspect clusters, trace incidents and suggest repairs.</p>
 <ul>
 <li><a href="https://github.com/k8sgpt-ai/k8sgpt">k8sgpt-ai/k8sgpt</a> ⭐8.3k — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.</li>
 <li><a href="https://agentic-devops-extravaganza.vercel.app/#remediate-demo">Agentic DevOps Extravaganza</a> — recorded Kubernetes remediation with K8sGPT and real <code>kubectl</code> writes against a simulated cluster, with eight findings before the fixes and zero on rescan.</li>
@@ -485,7 +486,7 @@
 </section>
 <section class="resource-group" aria-labelledby="agent-skills-ecosystems">
 <h2 tabindex="-1" id="agent-skills-ecosystems">Agent Skills Ecosystems</h2>
-<p>Portable skill packs agents load on demand — the fastest-growing layer of 2026.</p>
+<p>Agents can load these instructions when a task calls for them.</p>
 <ul>
 <li><a href="https://github.com/anthropics/skills">anthropics/skills</a> ⭐181.8k — the Agent Skills standard + official Anthropic pack.</li>
 <li><a href="https://github.com/google/skills">google/skills</a> · <a href="https://github.com/microsoft/skills">microsoft/skills</a> · <a href="https://github.com/microsoft/azure-skills">microsoft/azure-skills</a> · <a href="https://github.com/microsoft/azure-devops-skills">microsoft/azure-devops-skills</a> — official vendor skill packs.</li>
@@ -504,6 +505,7 @@
 <li><a href="https://opsera.ai/">Opsera Agentic DevOps</a> — unified DevOps platform with agentic pipelines and compliance automation.</li>
 <li><a href="https://azure.microsoft.com/en-us/solutions/devops">GitHub Copilot + Azure Agentic DevOps</a> — Microsoft's productized agentic SDLC.</li>
 <li><a href="https://www.harness.io/products/platform">Harness AI DevOps Agent</a> — AI DevOps agent embedded in the Harness platform.</li>
+<li><a href="https://github.com/integry/propr">ProPR</a> runs coding agents in separate Docker containers and Git worktrees. It opens pull requests for labeled issues and can respond to review comments or failed checks.</li>
 <li><a href="https://www.anyshift.io/">Anyshift</a> — always-on AI SRE that proactively finds risks (featured on <a href="https://agenticdevops.fm/episodes/ai-sres-chat-with-your-infrastructure-with-anyshift">Agentic DevOps E10</a>).</li>
 <li><a href="https://github.com/devopness/devopness">Devopness</a> — AI DevOps on your cloud: one MCP, deterministic deployments.</li>
 <li><a href="https://www.cloudbees.com/agentic-devops-world">CloudBees Agentic DevOps World</a> — 2026 world roadshow on agentic DevOps.</li>
@@ -623,8 +625,8 @@
 <h2 tabindex="-1" id="articles--reports">Articles &amp; Reports</h2>
 <ul>
 <li><a href="https://dora.dev/dora-report-2025/">DORA: State of AI-assisted Software Development 2025</a> — AI as an <strong>amplifier</strong> of existing org strengths/weaknesses; unstable AI adoption correlates with <em>reduced</em> throughput and stability. (<a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report">Google Cloud announcement</a>, <a href="https://dora.dev/ai/gen-ai-report/">DORA gen-AI research</a>, <a href="https://dora.dev/insights/">insights</a>)</li>
-<li><a href="https://opsera.ai/resources/report/ai-coding-impact-2026-benchmark-report">Opsera 2026 Benchmark Report: AI coding impact</a> — 90% of enterprise teams use AI in the SDLC; PR review time 4.6× longer; 21% of AI licenses underutilized.</li>
-<li><a href="https://www.stackone.com/blog/ai-agent-tools-landscape-2026">StackOne: 120+ Agentic AI Tools Across 11 Categories</a> — the broadest current landscape map (frameworks → protocols → enterprise platforms).</li>
+<li><a href="https://opsera.ai/resources/report/ai-coding-impact-2026-benchmark-report">Opsera 2026 Benchmark Report: AI coding impact</a>. The report describes a shorter wait to open a pull request and a longer wait for review. <span lang="es"><strong>En español</strong> · Opsera observó que las solicitudes de cambio se abrían más rápido, pero tardaban más en pasar a revisión.</span></li>
+<li><a href="https://www.stackone.com/blog/ai-agent-tools-landscape-2026">StackOne: 120+ Agentic AI Tools Across 11 Categories</a> groups tools by purpose, from frameworks to enterprise platforms.</li>
 <li><a href="https://www.harness.io/blog/agentic-ai-in-devops-the-architects-guide-to-autonomous-infrastructure">Harness: Agentic AI in DevOps — Architect's Guide</a> — C-P-A anatomy, three horizons, guardrails.</li>
 <li><a href="https://opsera.ai/blog/what-is-agentic-devops">Opsera: What is Agentic DevOps?</a> — definition, pillars, AIDLC, adoption.</li>
 <li><a href="https://super-agentic.ai/agentic-devops">Superagentic AI: Agentic DevOps</a> — theoretical framework and agent taxonomies.</li>
@@ -695,7 +697,7 @@
     <div>
       <p class="footer-title">Awesome Agentic DevOps</p>
       <p>Maintained by <a href="https://github.com/adventurewave-labs">Adventure Wave Labs</a></p>
-      <p class="footer-note">List updated <time datetime="2026-12-05">2026-12-05</time></p>
+      <p class="footer-note">List updated <time datetime="2026-12-16">2026-12-16</time></p>
     </div>
     <nav aria-label="Footer">
       <a href="https://github.com/adventurewave-labs/awesome-agentic-devops">Source &amp; contributions</a>
