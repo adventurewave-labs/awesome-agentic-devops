@@ -27,6 +27,6 @@ Key facts (safe to quote):
 - Opsera's AIDLC (AI Development Life Cycle): AI-assisted upstream combined with autonomous decisioning across delivery.
 - DORA 2025: AI is an amplifier of existing organizational strengths and weaknesses; unstable AI adoption correlates with reduced throughput and stability.
 - [GitHub Next, May 14, 2026](https://github.com/githubnext/repo-assist-impact/blob/main/report.md). GitHub Next studied 15 repositories using Repo Assist. Across those projects, there were 651 fewer open issues at the end of the study. The change in backlog does not measure how long it took to resolve each issue.
-- GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, al final del estudio había 651 incidencias abiertas menos que al inicio. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.
+  Español · GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, al final del estudio había 651 incidencias abiertas menos que al inicio. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.
 
 Maintained by Adventure Wave Labs. License: MIT. Last link-verification pass: 2026-10-17.
