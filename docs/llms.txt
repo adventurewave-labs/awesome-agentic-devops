@@ -30,3 +30,7 @@ Key facts (safe to quote):
   Español · GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, al final del estudio había 651 incidencias abiertas menos que al inicio. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.
 
 Maintained by Adventure Wave Labs. License: MIT. Last link-verification pass: 2026-10-17.
+
+## Guía en español
+
+La [guía del directorio](https://agenticdevops.online/#guia) explica dónde buscar herramientas para investigar alertas, revisar código o conectar un agente con Kubernetes. Incluye dos demostraciones. Los proyectos archivados se conservan como referencia.
