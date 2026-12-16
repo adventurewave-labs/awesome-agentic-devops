@@ -90,7 +90,7 @@ These tools inspect clusters, trace incidents and suggest repairs.
 - [kagent-dev/kagent](https://github.com/kagent-dev/kagent) — Cloud Native Agentic AI: run MCP tools and agents as Kubernetes CRDs (Solo.io).
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — toolkit for building your own AI SRE agents.
 - [kuafuai/DevOpsGPT](https://github.com/kuafuai/DevOpsGPT) — multi-agent system converting natural-language requirements into working DevOps workflows.
-- [GoogleCloudPlatform/kubectl-ai](https://github.com/GoogleCloudPlatform/kubectl-ai) — AI-powered kubectl: conversational cluster operations.
+- [gke-labs/kubectl-ai](https://github.com/gke-labs/kubectl-ai) — AI-powered kubectl: conversational cluster operations.
 - [VersusControl/versus-incident](https://github.com/VersusControl/versus-incident) — self-hosted AI SRE that learns normal system behavior and escalates anomalies.
 - [Arvo-AI/aurora](https://github.com/Arvo-AI/aurora) — agentic incident management & root-cause analysis built on LangGraph.
 - [mezmo/aura](https://github.com/mezmo/aura) — production-tested SRE agent platform with guardrails and APIs.
@@ -129,10 +129,10 @@ For building your own ops agents rather than adopting finished ones.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) — role-playing multi-agent orchestration.
 - [openai/openai-agents-python](https://github.com/openai/openai-agents-python) — the Agents SDK (what powers agenticsorg/devops).
 - [google/adk-python](https://github.com/google/adk-python) — Google Agent Development Kit.
-- [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) — production agent templates with CI/CD, eval, observability.
+- [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) **Archived.** Reference templates for agent projects. Check maintenance status before adopting a template.
 - [anthropics/skills](https://github.com/anthropics/skills) — the Agent Skills standard and official repository.
 - [Strands Agents](https://strandsagents.dev/) — AWS's open-source agent SDK (used in AWS's own CloudOps multi-agent samples).
-- [aws-samples/sample-cloudops-multi-agent-platform](https://github.com/aws-samples/sample-cloudops-multi-agent-platform) — hierarchical multi-agent CloudOps reference on Bedrock AgentCore.
+- [aws-samples/sample-cloudops-multi-agent-system](https://github.com/aws-samples/sample-cloudops-multi-agent-system) — hierarchical multi-agent CloudOps reference on Bedrock AgentCore.
 
 ## MCP: Cloud & Infrastructure
 
@@ -150,7 +150,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) — Vault secrets management.
 - [opentofu/opentofu-mcp-server](https://github.com/opentofu/opentofu-mcp-server) — OpenTofu Registry docs.
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/mcp-server/) — hosted Pulumi Cloud automation.
-- ⚠️ [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) — **archived**; AWS CLI execution with pipes/templates in Docker. Historically influential community MCP.
+- ⚠️ [alexei-led/cloud-mcp-server](https://github.com/alexei-led/cloud-mcp-server) **Archived.** The former AWS MCP server is kept here for reference.
 
 ## MCP: Kubernetes & Containers
 
@@ -158,7 +158,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) — open-source Kubernetes UI with built-in MCP server for AI-assisted operations.
 - [kubernetes-sigs/mcp-lifecycle-operator](https://github.com/kubernetes-sigs/mcp-lifecycle-operator) — declarative deployment/rollout of MCP servers on K8s.
 - [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) — TypeScript K8s operations (pods, deployments, services).
-- [manusa/kubernetes-mcp-server](https://github.com/manusa/kubernetes-mcp-server) — CRUD for any K8s resource + OpenShift support.
+- [containers/kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) — CRUD for any K8s resource + OpenShift support.
 - [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) — natural-language cluster interaction.
 - ⚠️ [alexei-led/k8s-mcp-server](https://github.com/alexei-led/k8s-mcp-server) — **archived**; kubectl/helm/istioctl/argocd in a Docker sandbox.
 - [weibaohui/kom](https://github.com/weibaohui/kom) & [weibaohui/k8m](https://github.com/weibaohui/k8m) — Go K8s SDK with built-in DevOps tools; multi-cluster management UI.
@@ -209,7 +209,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [okta/okta-mcp-server](https://github.com/okta/okta-mcp-server) — identity workflows for agents.
 - [Wiz WIN MCP Server](https://docs.wiz.io/dev/win-mcp-server) — CNAPP/cloud security.
 - [DopplerHQ/mcp-server](https://github.com/DopplerHQ/mcp-server) — secrets management (write-capable: scope service tokens).
-- [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) & [mcp-virustotal](https://github.com/BurtTheCoder/mcp-virustotal) — OSINT/threat-intel lookups.
+- [w0h1v/mcp-shodan](https://github.com/w0h1v/mcp-shodan) & [mcp-virustotal](https://github.com/w0h1v/mcp-virustotal) — OSINT/threat-intel lookups.
 - [nono (nolabs)](https://github.com/nolabs-ai/nono) — agent sandboxing CLI for local agent workloads (featured on [Agentic DevOps E13](https://agenticdevops.fm/episodes/ai-agent-sandboxing-with-nono)).
 
 ## MCP: Data Platform & FinOps
@@ -230,7 +230,7 @@ Agents can load these instructions when a task calls for them.
 - [anthropics/skills](https://github.com/anthropics/skills) — the Agent Skills standard + official Anthropic pack.
 - [google/skills](https://github.com/google/skills) · [microsoft/skills](https://github.com/microsoft/skills) · [microsoft/azure-skills](https://github.com/microsoft/azure-skills) · [microsoft/azure-devops-skills](https://github.com/microsoft/azure-devops-skills) — official vendor skill packs.
 - [harness/harness-skills](https://github.com/harness/harness-skills) — natural-language CI/CD skills for Claude Code/Cursor/Copilot.
-- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — 1,000+ skills from official teams and community.
+- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) A collection of skills for Claude Code.
 - [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) — 80+ DevOps/security/infra/compliance skills.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — engineering skill reference (structure/style input).
 - [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) — Terraform prompt/workflow skill.
