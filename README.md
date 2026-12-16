@@ -57,7 +57,7 @@ A synthesis of the definitions this list is built on:
 
 - [Agentic DevOps — Microsoft Build 2025 announcement](https://azure.microsoft.com/en-us/blog/agentic-devops-evolving-software-development-with-github-copilot-and-microsoft-azure) — the canonical launch framing of the term.
 - [Agentic DevOps in action: reimagining every phase of the developer lifecycle](https://developer.microsoft.com/blog/reimagining-every-phase-of-the-developer-lifecycle) — Microsoft Developer Blog, May 2025.
-- [What is Agentic DevOps? — Opsera](https://opsera.ai/blog/what-is-agentic-devops) — three pillars (contextual reasoning, autonomous course-correction, dynamic tool orchestration) + human-in-the-loop; the AIDLC model; the PR-review bottleneck (AI code cuts PR-open time 58%, PRs sit 4.6× longer in review).
+- [What is Agentic DevOps? — Opsera](https://opsera.ai/blog/what-is-agentic-devops) explains how teams assign tasks to agents and decide when a person needs to review the result.
 - [Agentic AI in DevOps: The Architect's Guide to Autonomous Infrastructure — Harness](https://www.harness.io/blog/agentic-ai-in-devops-the-architects-guide-to-autonomous-infrastructure) — the **C-P-A agent anatomy** (Context/Perception → Memory via RAG → Reasoning via ReAct → Tool use), three adoption horizons (Augmented Operator → Agent Swarms → Autonomous SRE), and guardrails for probabilistic ops (policy-as-code, contextual permissions, black-box recorder).
 - [Agentic DevOps — Superagentic AI](https://super-agentic.ai/agentic-devops) — theoretical framework: four pillars, agent taxonomies (Development/QA/SRE/Optimization agents), traditional-vs-agentic comparison.
 - [What are Agentic Workflows? — IBM](https://www.ibm.com/think/topics/agentic-workflows) — agentic workflows vs. static pipelines.
@@ -79,7 +79,7 @@ The interoperability layer that made agentic DevOps practical ([StackOne landsca
 
 ## Open-Source SRE & AIOps Agents
 
-The fastest-moving corner of agentic DevOps: agents that diagnose clusters, investigate incidents, and remediate.
+These tools inspect clusters, trace incidents and suggest repairs.
 
 - [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) ⭐8.3k — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.
 - [Agentic DevOps Extravaganza](https://agentic-devops-extravaganza.vercel.app/#remediate-demo) — recorded Kubernetes remediation with K8sGPT and real `kubectl` writes against a simulated cluster, with eight findings before the fixes and zero on rescan.
@@ -223,7 +223,7 @@ Official-first MCP servers for cloud providers and IaC.
 
 ## Agent Skills Ecosystems
 
-Portable skill packs agents load on demand — the fastest-growing layer of 2026.
+Agents can load these instructions when a task calls for them.
 
 - [anthropics/skills](https://github.com/anthropics/skills) ⭐181.8k — the Agent Skills standard + official Anthropic pack.
 - [google/skills](https://github.com/google/skills) · [microsoft/skills](https://github.com/microsoft/skills) · [microsoft/azure-skills](https://github.com/microsoft/azure-skills) · [microsoft/azure-devops-skills](https://github.com/microsoft/azure-devops-skills) — official vendor skill packs.
@@ -240,7 +240,7 @@ Portable skill packs agents load on demand — the fastest-growing layer of 2026
 - [Opsera Agentic DevOps](https://opsera.ai/) — unified DevOps platform with agentic pipelines and compliance automation.
 - [GitHub Copilot + Azure Agentic DevOps](https://azure.microsoft.com/en-us/solutions/devops) — Microsoft's productized agentic SDLC.
 - [Harness AI DevOps Agent](https://www.harness.io/products/platform) — AI DevOps agent embedded in the Harness platform.
-- [ProPR](https://github.com/integry/propr) — runs parallel coding agents in per-task Docker containers and Git worktrees; turns labeled GitHub issues into reviewable PRs and can re-run fixes after review or CI feedback.
+- [ProPR](https://github.com/integry/propr) runs coding agents in separate Docker containers and Git worktrees. It opens pull requests for labeled issues and can respond to review comments or failed checks.
 - [Anyshift](https://www.anyshift.io/) — always-on AI SRE that proactively finds risks (featured on [Agentic DevOps E10](https://agenticdevops.fm/episodes/ai-sres-chat-with-your-infrastructure-with-anyshift)).
 - [Devopness](https://github.com/devopness/devopness) — AI DevOps on your cloud: one MCP, deterministic deployments.
 - [CloudBees Agentic DevOps World](https://www.cloudbees.com/agentic-devops-world) — 2026 world roadshow on agentic DevOps.
@@ -279,8 +279,8 @@ Portable skill packs agents load on demand — the fastest-growing layer of 2026
 ## Articles & Reports
 
 - [DORA: State of AI-assisted Software Development 2025](https://dora.dev/dora-report-2025/) — AI as an **amplifier** of existing org strengths/weaknesses; unstable AI adoption correlates with *reduced* throughput and stability. ([Google Cloud announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), [DORA gen-AI research](https://dora.dev/ai/gen-ai-report/), [insights](https://dora.dev/insights/))
-- [Opsera 2026 Benchmark Report: AI coding impact](https://opsera.ai/resources/report/ai-coding-impact-2026-benchmark-report) — 90% of enterprise teams use AI in the SDLC; PR review time 4.6× longer; 21% of AI licenses underutilized.
-- [StackOne: 120+ Agentic AI Tools Across 11 Categories](https://www.stackone.com/blog/ai-agent-tools-landscape-2026) — the broadest current landscape map (frameworks → protocols → enterprise platforms).
+- [Opsera 2026 Benchmark Report: AI coding impact](https://opsera.ai/resources/report/ai-coding-impact-2026-benchmark-report) reports up to 58% less time to open a pull request. Pull requests with code generated by AI waited 4.6 times as long for review. <span lang="es">Opsera reporta una reducción de hasta 58% en el tiempo para abrir una solicitud de cambio. En las solicitudes con código generado por IA, el tiempo de espera para la revisión fue 4.6 veces el del grupo de comparación.</span>
+- [StackOne: 120+ Agentic AI Tools Across 11 Categories](https://www.stackone.com/blog/ai-agent-tools-landscape-2026) groups tools by purpose, from frameworks to enterprise platforms.
 - [Harness: Agentic AI in DevOps — Architect's Guide](https://www.harness.io/blog/agentic-ai-in-devops-the-architects-guide-to-autonomous-infrastructure) — C-P-A anatomy, three horizons, guardrails.
 - [Opsera: What is Agentic DevOps?](https://opsera.ai/blog/what-is-agentic-devops) — definition, pillars, AIDLC, adoption.
 - [Superagentic AI: Agentic DevOps](https://super-agentic.ai/agentic-devops) — theoretical framework and agent taxonomies.
