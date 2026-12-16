@@ -33,4 +33,4 @@ Maintained by Adventure Wave Labs. License: MIT. Last link-verification pass: 20
 
 ## Guía en español
 
-La [guía del directorio](https://agenticdevops.online/#guia) explica dónde buscar herramientas para investigar alertas, revisar código o conectar un agente con Kubernetes. Incluye dos demostraciones. Los proyectos archivados se conservan como referencia.
+La [guía del directorio](https://agenticdevops.online/#guia) explica dónde buscar herramientas para investigar alertas, revisar código o conectar un agente con Kubernetes. Los proyectos archivados se conservan como referencia.
