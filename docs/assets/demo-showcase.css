@@ -176,7 +176,7 @@
   text-decoration: none;
 }
 
-.demo-action::before {
+.demo-link-card .demo-action::before {
   position: absolute;
   inset: 0;
   content: "";

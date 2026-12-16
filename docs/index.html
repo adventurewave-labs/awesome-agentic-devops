@@ -105,6 +105,13 @@
   <header class="demo-heading">
     <h2 id="demos-title">Agentic DevOps demos</h2>
     <p>Try the demos from <a href="https://www.adventurewavelabs.space/#demos">Adventure Wave Labs</a>, including a Kubernetes incident and a simulated AWS cost review.</p>
+    <section lang="es" id="guia" aria-labelledby="guia-titulo">
+      <h3 id="guia-titulo">Guía de las demostraciones en español</h3>
+      <p>El directorio y las grabaciones están en inglés. Puedes empezar con estas tres pruebas.</p>
+      <p><a href="demos/kubernetes-incident-remediation/#guia">Incidente en Kubernetes</a>. Observa qué detecta K8sGPT antes y después de corregir ocho problemas simulados.</p>
+      <p><a href="demos/gitops-canary-rollback/#guia">Cómo volver a la versión estable</a>. Sigue el tráfico cuando falla una versión nueva y Argo Rollouts vuelve a la anterior.</p>
+      <p><a href="https://cloud-trim-demo.vercel.app/">CloudTrim</a>. Compara el uso y el costo estimado de recursos de AWS. El simulador genera los datos de consumo y facturación. El ahorro es hipotético.</p>
+    </section>
   </header>
 
   <article class="demo-feature demo-link-card">
@@ -318,11 +325,11 @@
 <p>The interoperability layer that made agentic DevOps practical (<a href="https://www.stackone.com/blog/ai-agent-tools-landscape-2026">StackOne landscape framing</a>: "MCP is how agents use tools. A2A is how agents collaborate.")</p>
 <ul>
 <li><a href="https://modelcontextprotocol.io/">Model Context Protocol</a> — the open standard for agent↔︎tool integration (now under the Linux Foundation).</li>
-<li><a href="https://github.com/modelcontextprotocol/servers">modelcontextprotocol/servers</a> ⭐91.3k — official reference server implementations.</li>
+<li><a href="https://github.com/modelcontextprotocol/servers">modelcontextprotocol/servers</a> — official reference server implementations.</li>
 <li><a href="https://github.com/modelcontextprotocol/python-sdk">modelcontextprotocol/python-sdk</a> / <a href="https://github.com/modelcontextprotocol/typescript-sdk">typescript-sdk</a> — official SDKs.</li>
 <li><a href="https://github.com/modelcontextprotocol/registry">modelcontextprotocol/registry</a> — community registry service for MCP servers.</li>
 <li><a href="https://docs.docker.com/ai/mcp-catalog-and-toolkit/">Docker MCP Catalog &amp; Toolkit</a> — verified containerized MCP servers + gateway governance.</li>
-<li><a href="https://a2a-protocol.org/">A2A (Agent2Agent protocol)</a> · <a href="https://github.com/a2aproject/A2A">a2aproject/A2A</a> ⭐26.2k — agent-to-agent interoperability, originally from Google, now Linux Foundation.</li>
+<li><a href="https://a2a-protocol.org/">A2A (Agent2Agent protocol)</a> · <a href="https://github.com/a2aproject/A2A">a2aproject/A2A</a> — agent-to-agent interoperability, originally from Google, now Linux Foundation.</li>
 <li><a href="https://docs.ag-ui.com/">AG-UI</a> — agent-to-user interaction protocol.</li>
 </ul>
 </section>
@@ -330,56 +337,57 @@
 <h2 tabindex="-1" id="open-source-sre--aiops-agents">Open-Source SRE &amp; AIOps Agents</h2>
 <p>These tools inspect clusters, trace incidents and suggest repairs.</p>
 <ul>
-<li><a href="https://github.com/k8sgpt-ai/k8sgpt">k8sgpt-ai/k8sgpt</a> ⭐8.3k — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.</li>
+<li><a href="https://github.com/k8sgpt-ai/k8sgpt">k8sgpt-ai/k8sgpt</a> — "Giving Kubernetes Superpowers to everyone"; the original K8s SRE-diagnosis agent.</li>
 <li><a href="https://agentic-devops-extravaganza.vercel.app/#remediate-demo">Agentic DevOps Extravaganza</a> — recorded Kubernetes remediation with K8sGPT and real <code>kubectl</code> writes against a simulated cluster, with eight findings before the fixes and zero on rescan.</li>
 <li><a href="https://aops-sre-pipeline.vercel.app/">A.O.P.S. SRE Pipeline</a> — alert-driven SRE pipeline that turns a Prometheus alert into a Slack runbook via n8n and Popeye, with a fixture-backed browser sandbox.</li>
-<li><a href="https://github.com/HolmesGPT/holmesgpt">HolmesGPT/holmesgpt</a> ⭐3.6k — CNCF Sandbox SRE agent for investigating production incidents and root causes across K8s, VMs, clouds, and databases (originated at Robusta).</li>
-<li><a href="https://github.com/keephq/keep">keephq/keep</a> ⭐12.4k — open-source AIOps and alert-management platform.</li>
-<li><a href="https://github.com/robusta-dev/robusta">robusta-dev/robusta</a> ⭐3.1k — smarter Prometheus alerts for Kubernetes: grouping, AI enrichment, automatic remediation.</li>
-<li><a href="https://github.com/kagent-dev/kagent">kagent-dev/kagent</a> ⭐4k — Cloud Native Agentic AI: run MCP tools and agents as Kubernetes CRDs (Solo.io).</li>
-<li><a href="https://github.com/Tracer-Cloud/opensre">Tracer-Cloud/opensre</a> ⭐12.1k — toolkit for building your own AI SRE agents.</li>
-<li><a href="https://github.com/kuafuai/DevOpsGPT">kuafuai/DevOpsGPT</a> ⭐6k — multi-agent system converting natural-language requirements into working DevOps workflows.</li>
-<li><a href="https://github.com/GoogleCloudPlatform/kubectl-ai">GoogleCloudPlatform/kubectl-ai</a> ⭐7.6k — AI-powered kubectl: conversational cluster operations.</li>
-<li><a href="https://github.com/VersusControl/versus-incident">VersusControl/versus-incident</a> ⭐863 — self-hosted AI SRE that learns normal system behavior and escalates anomalies.</li>
-<li><a href="https://github.com/Arvo-AI/aurora">Arvo-AI/aurora</a> ⭐436 — agentic incident management &amp; root-cause analysis built on LangGraph.</li>
-<li><a href="https://github.com/mezmo/aura">mezmo/aura</a> ⭐398 — production-tested SRE agent platform with guardrails and APIs.</li>
-<li><a href="https://github.com/SREGym/SREGym">SREGym/SREGym</a> ⭐355 — benchmark environment: "Can AI agents resolve production incidents?"</li>
-<li><a href="https://github.com/netdata/netdata">netdata/netdata</a> ⭐81k — AI-powered full-stack observability with an assistant layer.</li>
-<li><a href="https://github.com/kubeshark/kubeshark">kubeshark/kubeshark</a> ⭐12.1k — eBPF network observability for K8s (the telemetry these agents feed on).</li>
-<li><a href="https://github.com/metalbear-co/mirrord">metalbear-co/mirrord</a> ⭐5.4k — run local processes (including coding agents) as if inside your K8s cluster — agent-friendly dev/prod bridging.</li>
-<li><a href="https://github.com/chaterm/Chaterm">chaterm/Chaterm</a> ⭐3.1k — open-source AI terminal for cloud/infrastructure management.</li>
+<li><a href="https://github.com/HolmesGPT/holmesgpt">HolmesGPT/holmesgpt</a> — CNCF Sandbox SRE agent for investigating production incidents and root causes across K8s, VMs, clouds, and databases (originated at Robusta).</li>
+<li><a href="https://github.com/keephq/keep">keephq/keep</a> — open-source AIOps and alert-management platform.</li>
+<li><a href="https://github.com/robusta-dev/robusta">robusta-dev/robusta</a> — smarter Prometheus alerts for Kubernetes: grouping, AI enrichment, automatic remediation.</li>
+<li><a href="https://github.com/kagent-dev/kagent">kagent-dev/kagent</a> — Cloud Native Agentic AI: run MCP tools and agents as Kubernetes CRDs (Solo.io).</li>
+<li><a href="https://github.com/Tracer-Cloud/opensre">Tracer-Cloud/opensre</a> — toolkit for building your own AI SRE agents.</li>
+<li><a href="https://github.com/kuafuai/DevOpsGPT">kuafuai/DevOpsGPT</a> — multi-agent system converting natural-language requirements into working DevOps workflows.</li>
+<li><a href="https://github.com/GoogleCloudPlatform/kubectl-ai">GoogleCloudPlatform/kubectl-ai</a> — AI-powered kubectl: conversational cluster operations.</li>
+<li><a href="https://github.com/VersusControl/versus-incident">VersusControl/versus-incident</a> — self-hosted AI SRE that learns normal system behavior and escalates anomalies.</li>
+<li><a href="https://github.com/Arvo-AI/aurora">Arvo-AI/aurora</a> — agentic incident management &amp; root-cause analysis built on LangGraph.</li>
+<li><a href="https://github.com/mezmo/aura">mezmo/aura</a> — production-tested SRE agent platform with guardrails and APIs.</li>
+<li><a href="https://github.com/SREGym/SREGym">SREGym/SREGym</a> — benchmark environment: "Can AI agents resolve production incidents?"</li>
+<li><a href="https://github.com/netdata/netdata">netdata/netdata</a> — AI-powered full-stack observability with an assistant layer.</li>
+<li><a href="https://github.com/kubeshark/kubeshark">kubeshark/kubeshark</a> — eBPF network observability for K8s (the telemetry these agents feed on).</li>
+<li><a href="https://github.com/metalbear-co/mirrord">metalbear-co/mirrord</a> — run local processes (including coding agents) as if inside your K8s cluster — agent-friendly dev/prod bridging.</li>
+<li><a href="https://github.com/chaterm/Chaterm">chaterm/Chaterm</a> — open-source AI terminal for cloud/infrastructure management.</li>
 </ul>
 </section>
 <section class="resource-group" aria-labelledby="coding-agents--agentic-cicd">
 <h2 tabindex="-1" id="coding-agents--agentic-cicd">Coding Agents &amp; Agentic CI/CD</h2>
 <p>The "development agents" side of the lifecycle — and the workflow machinery that turns them into 24/7 repo operators.</p>
 <ul>
-<li><a href="https://github.github.com/gh-aw/">GitHub Agentic Workflows (gh-aw)</a> — agents as "a third pillar beside CI and CD": markdown-defined workflows compiled to hardened Actions YAML, sandboxed against the "lethal trifecta" (private data + untrusted content + outbound access), with per-run/daily AI-credit caps. Source: <a href="https://github.com/github/gh-aw">github/gh-aw</a> ⭐5.4k · <a href="https://github.github.com/gh-aw/gallery/">Workflow gallery</a> · <a href="https://githubnext.com/projects/agentic-workflows/">GitHub Next project page</a> · <a href="https://github.github.com/gh-aw/introduction/architecture/">Security architecture</a>.</li>
-<li><a href="https://github.com/githubnext/repo-assist-impact">Repo Assist impact report</a> — measured results from running agentic workflows across 13 repos (578 issues closed, median 8× faster issue resolution).</li>
-<li><a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a> ⭐151.7k — agentic terminal coding tool.</li>
-<li><a href="https://github.com/openai/codex">openai/codex</a> ⭐129.6k — lightweight terminal coding agent.</li>
-<li><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> ⭐107.4k — open-source Gemini agent in the terminal.</li>
-<li><a href="https://github.com/OpenHands/OpenHands">OpenHands/OpenHands</a> ⭐91.1k — AI-driven autonomous development platform (formerly OpenDevin).</li>
-<li><a href="https://github.com/Aider-AI/aider">Aider-AI/aider</a> ⭐49.6k — AI pair programming in the terminal; git-native.</li>
-<li><a href="https://github.com/sweepai/sweep">sweepai/sweep</a> ⭐7.7k — AI junior dev turning issues into reviewed PRs (JetBrains).</li>
-<li><a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a> ⭐40.1k — community instructions, agents, skills, and configs for GitHub Copilot.</li>
-<li><a href="https://github.com/dagger/dagger">dagger/dagger</a> ⭐16.3k — programmable CI/CD engine; its agent API powers agentic pipelines (<a href="https://agenticdevops.fm/episodes/agentic-ci-cd-with-solomon-hykes-of-dagger">podcast E3 with Solomon Hykes</a>).</li>
-<li><a href="https://github.com/microsoft/apm">microsoft/apm</a> — Agent Project Manager: Microsoft's spec-driven agent workflow runner.</li>
-<li><a href="https://githubnext.com/projects/continuous-ai/">GitHub Next: Continuous AI</a> — research program behind self-improving repositories.</li>
-<li><a href="https://github.com/marcuspat/turbo-flow">marcuspat/turbo-flow</a> ⭐176 · <a href="https://www.turboflow.online/rig-lite/">Install rig-lite</a> — the rules layer for AI-written code: a fail-closed cross-model review gate (builder ≠ reviewer, verdict as required status check), git-versioned agent memory, and worktree isolation — pure bash, any harness.</li>
-<li><a href="https://vostride.com">agent-qa</a> — runs natural-language web, Android and iOS regression checks through CLI or MCP, with persistent memidex memory, validated self-improvement and step/screenshot evidence for delivery reviews; early-stage FSL-1.1-ALv2 software with competing-use restrictions and separate model/infrastructure costs. <a href="https://vostride.com/docs/agent-qa/quickstart">Quickstart</a>.</li>
+<li><p><a href="https://github.github.com/gh-aw/">GitHub Agentic Workflows (gh-aw)</a> — agents as "a third pillar beside CI and CD": markdown-defined workflows compiled to hardened Actions YAML, sandboxed against the "lethal trifecta" (private data + untrusted content + outbound access), with per-run/daily AI-credit caps. Source: <a href="https://github.com/github/gh-aw">github/gh-aw</a> · <a href="https://github.github.com/gh-aw/gallery/">Workflow gallery</a> · <a href="https://githubnext.com/projects/agentic-workflows/">GitHub Next project page</a> · <a href="https://github.github.com/gh-aw/introduction/architecture/">Security architecture</a>.</p></li>
+<li><p><a href="https://github.com/githubnext/repo-assist-impact/blob/main/report.md">GitHub Next, May 14, 2026</a>. GitHub Next studied 15 repositories using Repo Assist. Across those projects, there were 651 fewer open issues at the end of the study. The change in backlog does not measure how long it took to resolve each issue.</p>
+<p><span lang="es">GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, al final del estudio había 651 incidencias abiertas menos que al inicio. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.</span></p></li>
+<li><p><a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a> — agentic terminal coding tool.</p></li>
+<li><p><a href="https://github.com/openai/codex">openai/codex</a> — lightweight terminal coding agent.</p></li>
+<li><p><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a> — open-source Gemini agent in the terminal.</p></li>
+<li><p><a href="https://github.com/OpenHands/OpenHands">OpenHands/OpenHands</a> — AI-driven autonomous development platform (formerly OpenDevin).</p></li>
+<li><p><a href="https://github.com/Aider-AI/aider">Aider-AI/aider</a> — AI pair programming in the terminal; git-native.</p></li>
+<li><p><a href="https://github.com/sweepai/sweep">sweepai/sweep</a> — AI junior dev turning issues into reviewed PRs (JetBrains).</p></li>
+<li><p><a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a> — community instructions, agents, skills, and configs for GitHub Copilot.</p></li>
+<li><p><a href="https://github.com/dagger/dagger">dagger/dagger</a> — programmable CI/CD engine; its agent API powers agentic pipelines (<a href="https://agenticdevops.fm/episodes/agentic-ci-cd-with-solomon-hykes-of-dagger">podcast E3 with Solomon Hykes</a>).</p></li>
+<li><p><a href="https://github.com/microsoft/apm">microsoft/apm</a> — Agent Project Manager: Microsoft's spec-driven agent workflow runner.</p></li>
+<li><p><a href="https://githubnext.com/projects/continuous-ai/">GitHub Next: Continuous AI</a> — research program behind self-improving repositories.</p></li>
+<li><p><a href="https://github.com/marcuspat/turbo-flow">marcuspat/turbo-flow</a> · <a href="https://www.turboflow.online/rig-lite/">Install rig-lite</a> — the rules layer for AI-written code: a fail-closed cross-model review gate (builder ≠ reviewer, verdict as required status check), git-versioned agent memory, and worktree isolation — pure bash, any harness.</p></li>
+<li><p><a href="https://vostride.com">agent-qa</a> — runs natural-language web, Android and iOS regression checks through CLI or MCP, with persistent memidex memory, validated self-improvement and step/screenshot evidence for delivery reviews; early-stage FSL-1.1-ALv2 software with competing-use restrictions and separate model/infrastructure costs. <a href="https://vostride.com/docs/agent-qa/quickstart">Quickstart</a>.</p></li>
 </ul>
 </section>
 <section class="resource-group" aria-labelledby="agent-frameworks--toolkits">
 <h2 tabindex="-1" id="agent-frameworks--toolkits">Agent Frameworks &amp; Toolkits</h2>
 <p>For building your own ops agents rather than adopting finished ones.</p>
 <ul>
-<li><a href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a> ⭐43.4k — graph-based agent orchestration.</li>
-<li><a href="https://github.com/crewAIInc/crewAI">crewAIInc/crewAI</a> ⭐59.8k — role-playing multi-agent orchestration.</li>
-<li><a href="https://github.com/openai/openai-agents-python">openai/openai-agents-python</a> ⭐30.1k — the Agents SDK (what powers agenticsorg/devops).</li>
-<li><a href="https://github.com/google/adk-python">google/adk-python</a> ⭐21.9k — Google Agent Development Kit.</li>
+<li><a href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a> — graph-based agent orchestration.</li>
+<li><a href="https://github.com/crewAIInc/crewAI">crewAIInc/crewAI</a> — role-playing multi-agent orchestration.</li>
+<li><a href="https://github.com/openai/openai-agents-python">openai/openai-agents-python</a> — the Agents SDK (what powers agenticsorg/devops).</li>
+<li><a href="https://github.com/google/adk-python">google/adk-python</a> — Google Agent Development Kit.</li>
 <li><a href="https://github.com/GoogleCloudPlatform/agent-starter-pack">GoogleCloudPlatform/agent-starter-pack</a> — production agent templates with CI/CD, eval, observability.</li>
-<li><a href="https://github.com/anthropics/skills">anthropics/skills</a> ⭐181.8k — the Agent Skills standard and official repository.</li>
+<li><a href="https://github.com/anthropics/skills">anthropics/skills</a> — the Agent Skills standard and official repository.</li>
 <li><a href="https://strandsagents.dev/">Strands Agents</a> — AWS's open-source agent SDK (used in AWS's own CloudOps multi-agent samples).</li>
 <li><a href="https://github.com/aws-samples/sample-cloudops-multi-agent-platform">aws-samples/sample-cloudops-multi-agent-platform</a> — hierarchical multi-agent CloudOps reference on Bedrock AgentCore.</li>
 </ul>
@@ -388,15 +396,15 @@
 <h2 tabindex="-1" id="mcp-cloud--infrastructure">MCP: Cloud &amp; Infrastructure</h2>
 <p>Official-first MCP servers for cloud providers and IaC.</p>
 <ul>
-<li><a href="https://github.com/aws/agent-toolkit-for-aws">aws/agent-toolkit-for-aws</a> ⭐2.9k — the current official AWS MCP/skills/plugins toolkit (IAM-aware, CloudWatch/CloudTrail audit).</li>
-<li><a href="https://github.com/awslabs/mcp">awslabs/mcp</a> ⭐9.8k — the original AWS Labs MCP collection (being folded into Agent Toolkit).</li>
-<li><a href="https://github.com/microsoft/mcp">microsoft/mcp</a> ⭐3.8k — official catalog of Microsoft MCP implementations.</li>
-<li><a href="https://github.com/google/mcp">google/mcp</a> · <a href="https://github.com/googleapis/gcloud-mcp">googleapis/gcloud-mcp</a> ⭐928 · <a href="https://github.com/GoogleCloudPlatform/cloud-run-mcp">GoogleCloudPlatform/cloud-run-mcp</a> — official Google/GCP MCP surfaces.</li>
+<li><a href="https://github.com/aws/agent-toolkit-for-aws">aws/agent-toolkit-for-aws</a> — the current official AWS MCP/skills/plugins toolkit (IAM-aware, CloudWatch/CloudTrail audit).</li>
+<li><a href="https://github.com/awslabs/mcp">awslabs/mcp</a> — the original AWS Labs MCP collection (being folded into Agent Toolkit).</li>
+<li><a href="https://github.com/microsoft/mcp">microsoft/mcp</a> — official catalog of Microsoft MCP implementations.</li>
+<li><a href="https://github.com/google/mcp">google/mcp</a> · <a href="https://github.com/googleapis/gcloud-mcp">googleapis/gcloud-mcp</a> · <a href="https://github.com/GoogleCloudPlatform/cloud-run-mcp">GoogleCloudPlatform/cloud-run-mcp</a> — official Google/GCP MCP surfaces.</li>
 <li><a href="https://github.com/cloudflare/mcp-server-cloudflare">cloudflare/mcp-server-cloudflare</a> — Workers, KV, R2, D1.</li>
 <li><a href="https://github.com/heroku/heroku-mcp-server">heroku/heroku-mcp-server</a> — full Heroku app lifecycle via CLI.</li>
 <li><a href="https://github.com/digitalocean-labs/mcp-digitalocean">digitalocean-labs/mcp-digitalocean</a> — droplets, App Platform, databases.</li>
 <li><a href="https://github.com/vercel/vercel-mcp-overview">vercel/vercel-mcp-overview</a> — hosted Vercel MCP for projects &amp; deployments.</li>
-<li><a href="https://github.com/hashicorp/terraform-mcp-server">hashicorp/terraform-mcp-server</a> ⭐1.6k — Terraform Registry + HCP Terraform.</li>
+<li><a href="https://github.com/hashicorp/terraform-mcp-server">hashicorp/terraform-mcp-server</a> — Terraform Registry + HCP Terraform.</li>
 <li><a href="https://github.com/hashicorp/vault-mcp-server">hashicorp/vault-mcp-server</a> — Vault secrets management.</li>
 <li><a href="https://github.com/opentofu/opentofu-mcp-server">opentofu/opentofu-mcp-server</a> — OpenTofu Registry docs.</li>
 <li><a href="https://www.pulumi.com/docs/ai/mcp-server/">Pulumi MCP Server</a> — hosted Pulumi Cloud automation.</li>
@@ -406,15 +414,15 @@
 <section class="resource-group" aria-labelledby="mcp-kubernetes--containers">
 <h2 tabindex="-1" id="mcp-kubernetes--containers">MCP: Kubernetes &amp; Containers</h2>
 <ul>
-<li><a href="https://github.com/containers/kubernetes-mcp-server">containers/kubernetes-mcp-server</a> ⭐2.2k — K8s + OpenShift operations with a read-only mode and production guide.</li>
-<li><a href="https://github.com/skyhook-io/radar">skyhook-io/radar</a> ⭐3.8k — open-source Kubernetes UI with built-in MCP server for AI-assisted operations.</li>
+<li><a href="https://github.com/containers/kubernetes-mcp-server">containers/kubernetes-mcp-server</a> — K8s + OpenShift operations with a read-only mode and production guide.</li>
+<li><a href="https://github.com/skyhook-io/radar">skyhook-io/radar</a> — open-source Kubernetes UI with built-in MCP server for AI-assisted operations.</li>
 <li><a href="https://github.com/kubernetes-sigs/mcp-lifecycle-operator">kubernetes-sigs/mcp-lifecycle-operator</a> — declarative deployment/rollout of MCP servers on K8s.</li>
-<li><a href="https://github.com/Flux159/mcp-server-kubernetes">Flux159/mcp-server-kubernetes</a> ⭐1.6k — TypeScript K8s operations (pods, deployments, services).</li>
+<li><a href="https://github.com/Flux159/mcp-server-kubernetes">Flux159/mcp-server-kubernetes</a> — TypeScript K8s operations (pods, deployments, services).</li>
 <li><a href="https://github.com/manusa/kubernetes-mcp-server">manusa/kubernetes-mcp-server</a> — CRUD for any K8s resource + OpenShift support.</li>
 <li><a href="https://github.com/rohitg00/kubectl-mcp-server">rohitg00/kubectl-mcp-server</a> — natural-language cluster interaction.</li>
 <li>⚠️ <a href="https://github.com/alexei-led/k8s-mcp-server">alexei-led/k8s-mcp-server</a> — <strong>archived</strong>; kubectl/helm/istioctl/argocd in a Docker sandbox.</li>
 <li><a href="https://github.com/weibaohui/kom">weibaohui/kom</a> &amp; <a href="https://github.com/weibaohui/k8m">weibaohui/k8m</a> — Go K8s SDK with built-in DevOps tools; multi-cluster management UI.</li>
-<li><a href="https://github.com/controlplaneio-fluxcd/flux-operator/tree/main/cmd/mcp">controlplaneio-fluxcd/flux-operator (MCP)</a> ⭐774 — Flux MCP from CNCF maintainers: drift detection, RCA, multi-cluster compare, impersonation, read-only mode.</li>
+<li><a href="https://github.com/controlplaneio-fluxcd/flux-operator/tree/main/cmd/mcp">controlplaneio-fluxcd/flux-operator (MCP)</a> — Flux MCP from CNCF maintainers: drift detection, RCA, multi-cluster compare, impersonation, read-only mode.</li>
 <li><a href="https://github.com/ckreiling/mcp-server-docker">ckreiling/mcp-server-docker</a> — Docker containers/images/volumes/networks.</li>
 <li><a href="https://github.com/manusa/podman-mcp-server">manusa/podman-mcp-server</a> — Podman, pods included.</li>
 <li><a href="https://github.com/docker/hub-mcp">docker/hub-mcp</a> &amp; <a href="https://github.com/docker/mcp-registry">docker/mcp-registry</a> — Docker Hub workflows; verified MCP registry/catalog.</li>
@@ -423,8 +431,8 @@
 <section class="resource-group" aria-labelledby="mcp-observability--incident-response">
 <h2 tabindex="-1" id="mcp-observability--incident-response">MCP: Observability &amp; Incident Response</h2>
 <ul>
-<li><a href="https://github.com/grafana/mcp-grafana">grafana/mcp-grafana</a> ⭐3.6k — dashboards, incidents, datasources, and Prometheus/Alertmanager.</li>
-<li><a href="https://github.com/getsentry/toolkit">getsentry/toolkit</a> ⭐931 — home of Sentry's MCP (error tracking for human-in-the-loop debugging agents; formerly <code>sentry-mcp</code>).</li>
+<li><a href="https://github.com/grafana/mcp-grafana">grafana/mcp-grafana</a> — dashboards, incidents, datasources, and Prometheus/Alertmanager.</li>
+<li><a href="https://github.com/getsentry/toolkit">getsentry/toolkit</a> — home of Sentry's MCP (error tracking for human-in-the-loop debugging agents; formerly <code>sentry-mcp</code>).</li>
 <li><a href="https://github.com/datadog-labs/mcp-server">datadog-labs/mcp-server</a> + <a href="https://docs.datadoghq.com/mcp_server/setup/">Datadog MCP setup docs</a> — Datadog observability for agents.</li>
 <li><a href="https://docs.honeycomb.io/integrations/mcp/">Honeycomb MCP</a> — traces, metrics, logs, SLOs, triggers via OAuth 2.1/scoped keys.</li>
 <li><a href="https://www.elastic.co/docs/explore-analyze/ai-features/agent-builder/mcp-server">Elastic Agent Builder MCP</a> — build observability agents on the Elastic stack.</li>
@@ -441,16 +449,16 @@
 <section class="resource-group" aria-labelledby="mcp-cicd--version-control">
 <h2 tabindex="-1" id="mcp-cicd--version-control">MCP: CI/CD &amp; Version Control</h2>
 <ul>
-<li><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a> ⭐33.7k — GitHub's official MCP (repos, issues, PRs, Actions).</li>
+<li><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a> — GitHub's official MCP (repos, issues, PRs, Actions).</li>
 <li><a href="https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/">GitLab MCP server</a> — GitLab-hosted MCP endpoint.</li>
 <li><a href="https://github.com/atlassian/atlassian-mcp-server">atlassian/atlassian-mcp-server</a> — official Rovo MCP: Jira, Confluence, JSM, Bitbucket, Compass.</li>
 <li><a href="https://linear.app/docs/mcp">Linear MCP</a> — hosted MCP with OAuth 2.1 dynamic registration and a read-only endpoint.</li>
-<li><a href="https://github.com/microsoft/azure-devops-mcp">microsoft/azure-devops-mcp</a> ⭐2.1k — official Azure DevOps MCP (repos, work items, pipelines).</li>
+<li><a href="https://github.com/microsoft/azure-devops-mcp">microsoft/azure-devops-mcp</a> — official Azure DevOps MCP (repos, work items, pipelines).</li>
 <li><a href="https://github.com/jenkinsci/mcp-server-plugin">jenkinsci/mcp-server-plugin</a> — Jenkins as an MCP server.</li>
-<li><a href="https://github.com/argoproj-labs/mcp-for-argocd">argoproj-labs/mcp-for-argocd</a> ⭐588 — Argo CD GitOps MCP.</li>
+<li><a href="https://github.com/argoproj-labs/mcp-for-argocd">argoproj-labs/mcp-for-argocd</a> — Argo CD GitOps MCP.</li>
 <li><a href="https://github.com/CircleCI-Public/mcp-server-circleci">CircleCI-Public/mcp-server-circleci</a> — build failure logs, flaky-test detection.</li>
 <li><a href="https://github.com/harness/mcp-server">harness/mcp-server</a> — CI/CD pipelines with a risk-tiered model that blocks destructive ops without confirmation.</li>
-<li><a href="https://github.com/Tiberriver256/mcp-server-azure-devops">Tiberriver256/mcp-server-azure-devops</a> ⭐394 — community Azure DevOps MCP.</li>
+<li><a href="https://github.com/Tiberriver256/mcp-server-azure-devops">Tiberriver256/mcp-server-azure-devops</a> — community Azure DevOps MCP.</li>
 <li>⚠️ <a href="https://github.com/ko1ynnky/github-actions-mcp-server">ko1ynnky/github-actions-mcp-server</a> — <strong>archived</strong>; GitHub Actions interaction.</li>
 </ul>
 </section>
@@ -458,10 +466,10 @@
 <h2 tabindex="-1" id="mcp-security--agent-safety">MCP: Security &amp; Agent Safety</h2>
 <ul>
 <li><a href="https://owasp.org/www-project-mcp-top-10/">OWASP MCP Top 10</a> — the risk framework for MCP-powered agentic pipelines.</li>
-<li><a href="https://github.com/snyk/agent-scan">snyk/agent-scan</a> ⭐3.1k — security scanner for AI agents, MCP servers, and agent skills.</li>
+<li><a href="https://github.com/snyk/agent-scan">snyk/agent-scan</a> — security scanner for AI agents, MCP servers, and agent skills.</li>
 <li><a href="https://github.com/snyk/studio-mcp">snyk/studio-mcp</a> + <a href="https://docs.snyk.io/evo-by-snyk/agentic-security-with-snyk-studio/getting-started-with-snyk-studio">Snyk Studio docs</a> — SCA/code/IaC/container/SBOM/secret scans via <code>snyk mcp</code>.</li>
-<li><a href="https://github.com/SonarSource/sonarqube-mcp-server">SonarSource/sonarqube-mcp-server</a> ⭐665 — code quality &amp; security insights.</li>
-<li><a href="https://github.com/cisco-ai-defense/mcp-scanner">cisco-ai-defense/mcp-scanner</a> ⭐1.1k — scan MCP servers with YARA rules + LLM-as-judge.</li>
+<li><a href="https://github.com/SonarSource/sonarqube-mcp-server">SonarSource/sonarqube-mcp-server</a> — code quality &amp; security insights.</li>
+<li><a href="https://github.com/cisco-ai-defense/mcp-scanner">cisco-ai-defense/mcp-scanner</a> — scan MCP servers with YARA rules + LLM-as-judge.</li>
 <li><a href="https://github.com/aquasecurity/trivy-mcp">aquasecurity/trivy-mcp</a> — Trivy vulnerability/misconfiguration/secret scanning via MCP.</li>
 <li><a href="https://github.com/CrowdStrike/falcon-mcp">CrowdStrike/falcon-mcp</a> — Falcon SOC automation (threat detection, NG-SIEM, CSPM).</li>
 <li><a href="https://github.com/okta/okta-mcp-server">okta/okta-mcp-server</a> — identity workflows for agents.</li>
@@ -474,13 +482,13 @@
 <section class="resource-group" aria-labelledby="mcp-data-platform--finops">
 <h2 tabindex="-1" id="mcp-data-platform--finops">MCP: Data Platform &amp; FinOps</h2>
 <ul>
-<li><a href="https://github.com/googleapis/mcp-toolbox">googleapis/mcp-toolbox</a> ⭐16.7k — MCP Toolbox for Databases.</li>
-<li><a href="https://github.com/bytebase/dbhub">bytebase/dbhub</a> ⭐3.7k — universal SQL MCP (Postgres, MySQL, SQL Server, SQLite; read-only mode, row limits).</li>
-<li><a href="https://github.com/mongodb-js/mongodb-mcp-server">mongodb-js/mongodb-mcp-server</a> ⭐1.1k — MongoDB/Atlas.</li>
+<li><a href="https://github.com/googleapis/mcp-toolbox">googleapis/mcp-toolbox</a> — MCP Toolbox for Databases.</li>
+<li><a href="https://github.com/bytebase/dbhub">bytebase/dbhub</a> — universal SQL MCP (Postgres, MySQL, SQL Server, SQLite; read-only mode, row limits).</li>
+<li><a href="https://github.com/mongodb-js/mongodb-mcp-server">mongodb-js/mongodb-mcp-server</a> — MongoDB/Atlas.</li>
 <li><a href="https://github.com/redis/mcp-redis">redis/mcp-redis</a> — natural-language Redis management + vector search.</li>
 <li><a href="https://github.com/dbt-labs/dbt-mcp">dbt-labs/dbt-mcp</a> — dbt Core/Fusion/Platform context.</li>
 <li><a href="https://github.com/vantage-sh/vantage-mcp-server">vantage-sh/vantage-mcp-server</a> — FinOps: cloud spend, budgets, anomalies.</li>
-<li><a href="https://github.com/infracost/infracost">infracost/infracost</a> ⭐12.6k — cloud cost estimates in CLIs, CI/CD, and coding agents ("shift FinOps left").</li>
+<li><a href="https://github.com/infracost/infracost">infracost/infracost</a> — cloud cost estimates in CLIs, CI/CD, and coding agents ("shift FinOps left").</li>
 <li><a href="https://gitlab.com/azmartone671/dchub-mcp-server">azmartone671/dchub-mcp-server</a> — remote MCP for data-center &amp; grid-power intelligence (DCPI across 300+ markets); free to start at <a href="https://dchub.cloud/connect?utm_source=adventurewave-agentic-devops&amp;utm_medium=listing&amp;utm_campaign=directories">https://dchub.cloud/connect?utm_source=adventurewave-agentic-devops&amp;utm_medium=listing&amp;utm_campaign=directories</a> (endpoint <a href="https://dchub.cloud/mcp">https://dchub.cloud/mcp</a>).</li>
 </ul>
 </section>
@@ -488,11 +496,11 @@
 <h2 tabindex="-1" id="agent-skills-ecosystems">Agent Skills Ecosystems</h2>
 <p>Agents can load these instructions when a task calls for them.</p>
 <ul>
-<li><a href="https://github.com/anthropics/skills">anthropics/skills</a> ⭐181.8k — the Agent Skills standard + official Anthropic pack.</li>
+<li><a href="https://github.com/anthropics/skills">anthropics/skills</a> — the Agent Skills standard + official Anthropic pack.</li>
 <li><a href="https://github.com/google/skills">google/skills</a> · <a href="https://github.com/microsoft/skills">microsoft/skills</a> · <a href="https://github.com/microsoft/azure-skills">microsoft/azure-skills</a> · <a href="https://github.com/microsoft/azure-devops-skills">microsoft/azure-devops-skills</a> — official vendor skill packs.</li>
 <li><a href="https://github.com/harness/harness-skills">harness/harness-skills</a> — natural-language CI/CD skills for Claude Code/Cursor/Copilot.</li>
-<li><a href="https://github.com/VoltAgent/awesome-agent-skills">VoltAgent/awesome-agent-skills</a> ⭐35.9k — 1,000+ skills from official teams and community.</li>
-<li><a href="https://github.com/BagelHole/DevOps-Security-Agent-Skills">BagelHole/DevOps-Security-Agent-Skills</a> ⭐1.2k — 80+ DevOps/security/infra/compliance skills.</li>
+<li><a href="https://github.com/VoltAgent/awesome-agent-skills">VoltAgent/awesome-agent-skills</a> — 1,000+ skills from official teams and community.</li>
+<li><a href="https://github.com/BagelHole/DevOps-Security-Agent-Skills">BagelHole/DevOps-Security-Agent-Skills</a> — 80+ DevOps/security/infra/compliance skills.</li>
 <li><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a> — engineering skill reference (structure/style input).</li>
 <li><a href="https://github.com/antonbabenko/terraform-skill">antonbabenko/terraform-skill</a> — Terraform prompt/workflow skill.</li>
 <li><a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops#install-skills-into-your-coding-agent">DevOpsAIguru123 skill installer</a> — one command installs 360+ official skills into Claude Code/Cursor/Codex/VS Code.</li>
@@ -660,12 +668,12 @@
 <ul>
 <li><a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> — scored, official-first catalog with CI auditing and skill installer (80+ entries).</li>
 <li><a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — MCP servers for DevOps practitioners.</li>
-<li><a href="https://github.com/rohitg00/awesome-devops-mcp-servers">rohitg00/awesome-devops-mcp-servers</a> ⭐1k — DevOps-focused MCP discovery list.</li>
-<li><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a> ⭐96.5k — the canonical all-domain MCP list.</li>
+<li><a href="https://github.com/rohitg00/awesome-devops-mcp-servers">rohitg00/awesome-devops-mcp-servers</a> — DevOps-focused MCP discovery list.</li>
+<li><a href="https://github.com/punkpeye/awesome-mcp-servers">punkpeye/awesome-mcp-servers</a> — the canonical all-domain MCP list.</li>
 <li><a href="https://github.com/punkpeye/awesome-mcp-clients">punkpeye/awesome-mcp-clients</a> — MCP-compatible clients.</li>
-<li><a href="https://github.com/e2b-dev/awesome-ai-agents">e2b-dev/awesome-ai-agents</a> ⭐30.5k — autonomous agent list.</li>
-<li><a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a> ⭐40.1k — Copilot instructions/agents/skills.</li>
-<li><a href="https://github.com/hesreallyhim/awesome-claude-code">hesreallyhim/awesome-claude-code</a> ⭐55.9k — Claude Code resources.</li>
+<li><a href="https://github.com/e2b-dev/awesome-ai-agents">e2b-dev/awesome-ai-agents</a> — autonomous agent list.</li>
+<li><a href="https://github.com/github/awesome-copilot">github/awesome-copilot</a> — Copilot instructions/agents/skills.</li>
+<li><a href="https://github.com/hesreallyhim/awesome-claude-code">hesreallyhim/awesome-claude-code</a> — Claude Code resources.</li>
 </ul>
 </section>
 <section class="resource-group" aria-labelledby="contributing">
@@ -686,7 +694,7 @@
 <p><strong>Web:</strong> <a href="https://agenticdevops.online">agenticdevops.online</a> — this list as a website (Vercel; rebuild with <code>scripts/build-site.sh</code> after editing this README).</p>
 </blockquote>
 <p>A curated list of <strong>Agentic DevOps</strong> resources — the shift from deterministic, script-driven DevOps to autonomous AI agents that reason, act on infrastructure, self-correct, and collaborate with humans across the software delivery lifecycle.</p>
-<p>Curated from six seed sources, then extended with independent web, GitHub, and YouTube research. <strong>Every GitHub link was verified against the live API on 2026-10-17</strong> (archived/moved repos were caught and handled — see the ⚠️ notes). Star counts are ⭐ as of that date.</p>
+<p>Curated from six seed sources, then extended with independent web, GitHub, and YouTube research. <strong>Every GitHub link was verified against the live API on 2026-10-17</strong> (archived/moved repos were caught and handled — see the ⚠️ notes).</p>
 <p><strong>🌐 Web directory:</strong> <a href="https://awesome-agentic-devops.vercel.app">awesome-agentic-devops.vercel.app</a> — this list as a searchable, filterable single-page site.</p>
 <p><strong>Sources:</strong> <a href="https://agenticdevops.fm">agenticdevops.fm</a> · <a href="https://opsera.ai/blog/what-is-agentic-devops">Opsera: What is Agentic DevOps?</a> · <a href="https://github.com/agenticsorg/devops">agenticsorg/devops</a> · <a href="https://super-agentic.ai/agentic-devops">super-agentic.ai</a> · <a href="https://github.com/DevOpsAIguru123/awesome-agentic-devops">DevOpsAIguru123/awesome-agentic-devops</a> · <a href="https://github.com/agenticdevops/awesome-devops-mcp">agenticdevops/awesome-devops-mcp</a> — plus DORA, Microsoft/GitHub, Harness, StackOne, and the open-source SRE-agent ecosystem.</p>
 </details>
