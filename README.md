@@ -105,9 +105,9 @@ These tools inspect clusters, trace incidents and suggest repairs.
 The "development agents" side of the lifecycle — and the workflow machinery that turns them into 24/7 repo operators.
 
 - [GitHub Agentic Workflows (gh-aw)](https://github.github.com/gh-aw/) — agents as "a third pillar beside CI and CD": markdown-defined workflows compiled to hardened Actions YAML, sandboxed against the "lethal trifecta" (private data + untrusted content + outbound access), with per-run/daily AI-credit caps. Source: [github/gh-aw](https://github.com/github/gh-aw) · [Workflow gallery](https://github.github.com/gh-aw/gallery/) · [GitHub Next project page](https://githubnext.com/projects/agentic-workflows/) · [Security architecture](https://github.github.com/gh-aw/introduction/architecture/).
-- [GitHub Next, May 14, 2026](https://github.com/githubnext/repo-assist-impact/blob/main/report.md). GitHub Next studied 15 repositories using Repo Assist. Across those projects, there were 651 fewer open issues at the end of the study. The change in backlog does not measure how long it took to resolve each issue.
+- [GitHub Next, May 14, 2026](https://github.com/githubnext/repo-assist-impact/blob/main/report.md). GitHub Next studied 15 repositories using Repo Assist. Across those projects, the number of open issues fell by a net total of 651. The change in backlog does not measure how long it took to resolve each issue.
 
-  <span lang="es">GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, al final del estudio había 651 incidencias abiertas menos que al inicio. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.</span>
+  <span lang="es">GitHub Next estudió 15 repositorios que usaban Repo Assist. En conjunto, el número de incidencias abiertas registró una disminución neta de 651. Esa cifra no indica cuánto tardó el equipo en resolver cada incidencia.</span>
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) — agentic terminal coding tool.
 - [openai/codex](https://github.com/openai/codex) — lightweight terminal coding agent.
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) — open-source Gemini agent in the terminal.
