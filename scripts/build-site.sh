@@ -167,3 +167,21 @@ if (( legacy_status == 0 )); then
   echo "Legacy canonical-domain reference found outside docs/vercel.json" >&2
   exit 1
 fi
+
+# Keep the active Docker Hub server distinct from the archived registry.
+python3 - <<'PY'
+from pathlib import Path
+import re
+page = Path("docs/index.html").read_text()
+entries = re.findall(r"<li>(.*?)</li>", page, re.S)
+def check(condition, message):
+    if not condition:
+        raise SystemExit(message)
+registry = [row for row in entries if 'github.com/docker/mcp-registry"' in row]
+check(len(registry) == 1 and "Archived" in registry[0], "Identify the archived Docker registry")
+check(any("github.com/docker/hub-mcp" in row and "archived" not in row.lower() for row in entries),
+      "Keep the Docker Hub server separate")
+check(any("https://hub.docker.com/mcp" in row for row in entries), "Link to the Docker catalog")
+check(re.search(r'<p>[^<]*<a href="https://hub.docker.com/mcp">[^<]+</a>[^<]*<a href="https://github.com/docker/mcp-registry">[^<]+</a> está archivado', page),
+      "Check the Spanish Docker catalog link and archive notice")
+PY
