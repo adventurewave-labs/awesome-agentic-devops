@@ -165,7 +165,9 @@ Official-first MCP servers for cloud providers and IaC.
 - [controlplaneio-fluxcd/flux-operator (MCP)](https://github.com/controlplaneio-fluxcd/flux-operator/tree/main/cmd/mcp) — Flux MCP from CNCF maintainers: drift detection, RCA, multi-cluster compare, impersonation, read-only mode.
 - [ckreiling/mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) — Docker containers/images/volumes/networks.
 - [manusa/podman-mcp-server](https://github.com/manusa/podman-mcp-server) — Podman, pods included.
-- [docker/hub-mcp](https://github.com/docker/hub-mcp) & [docker/mcp-registry](https://github.com/docker/mcp-registry) — Docker Hub workflows; verified MCP registry/catalog.
+- [docker/hub-mcp](https://github.com/docker/hub-mcp) connects agents to Docker Hub.
+- Browse available servers in the [Docker MCP Catalog](https://hub.docker.com/mcp).
+- [docker/mcp-registry](https://github.com/docker/mcp-registry) **Archived.** Docker keeps this repository for reference.
 
 ## MCP: Observability & Incident Response
 
