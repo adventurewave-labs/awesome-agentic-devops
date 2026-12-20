@@ -177,6 +177,13 @@ entries = re.findall(r"<li>(.*?)</li>", page, re.S)
 def check(condition, message):
     if not condition:
         raise SystemExit(message)
+for path, phrase in [("", "supported tool"), ("es/", "herramienta compatible")]:
+    link = "https://www.turboflow.online/" + path + "rig-lite/#setup"
+    rows = [row for row in re.findall(r"<p>(.*?)</p>", page, re.S) if link in row]
+    check(len(rows) == 1 and all(term in rows[0] for term in (phrase, "Bash", "Python 3")),
+          "Check Turbo Flow setup and runtime requirements for " + link)
+check(not re.search(r"pure bash|any harness|cualquier agente de código", page, re.I),
+      "Remove universal compatibility claims")
 registry = [row for row in entries if 'github.com/docker/mcp-registry"' in row]
 check(len(registry) == 1 and "Archived" in registry[0], "Identify the archived Docker registry")
 check(any("github.com/docker/hub-mcp" in row and "archived" not in row.lower() for row in entries),
