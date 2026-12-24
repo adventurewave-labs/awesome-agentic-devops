@@ -182,6 +182,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [pydantic/logfire-mcp](https://github.com/pydantic/logfire-mcp) — OpenTelemetry-native observability.
 - [Comet-ML/opik-mcp](https://github.com/comet-ml/opik-mcp) — LLM observability and traces.
 - [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) — query and analyze Prometheus.
+- [ctlplne/probectl](https://github.com/ctlplne/probectl) — an agent can start with an incident ID, identify the contributing telemetry and inspect network flows.
 - ⚠️ [dynatrace-oss/dynatrace-mcp](https://github.com/dynatrace-oss/dynatrace-mcp) — **archived 2026**; still referenced widely but no longer maintained.
 - ⚠️ [PagerDuty/pagerduty-mcp-server](https://github.com/PagerDuty/pagerduty-mcp-server) — **archived**; PagerDuty's incident MCP has moved to product-managed surfaces.
 
