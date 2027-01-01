@@ -196,6 +196,7 @@ Official-first MCP servers for cloud providers and IaC.
 - [argoproj-labs/mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) — Argo CD GitOps MCP.
 - [CircleCI-Public/mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) — build failure logs, flaky-test detection.
 - [harness/mcp-server](https://github.com/harness/mcp-server) — CI/CD pipelines with a risk-tiered model that blocks destructive ops without confirmation.
+- [Zipline MCP](https://zipline.fast/docs/mcp) — hosted MCP for GitHub Actions jobs that run on Zipline: find failed runs, read job logs, rerun jobs or cancel runs.
 - [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) — community Azure DevOps MCP.
 - ⚠️ [ko1ynnky/github-actions-mcp-server](https://github.com/ko1ynnky/github-actions-mcp-server) — **archived**; GitHub Actions interaction.
 
